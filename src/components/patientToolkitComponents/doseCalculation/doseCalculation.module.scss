@@ -1,0 +1,338 @@
+/* =========================
+   BASE (DESKTOP – UNCHANGED)
+   ========================= */
+
+.wrapper {
+  background: #fff;
+}
+
+.left {
+  background: #ffc08226;
+  display: flex;
+  align-items: end;
+  justify-content: center;
+}
+
+.image {
+  max-width: 100%;
+  height: auto;
+}
+
+.cardIcon{
+  width: 90%;
+
+}
+
+.right {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(225, 170, 77, 0) 0%,
+      rgba(225, 170, 77, 0.4) 118.33%
+    ),
+    #f15938;
+
+padding-inline-start: 60px;
+    padding-top: 60px;
+}
+
+.title {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 55px;
+  padding-bottom: 40px;
+}
+
+.doseSection {
+  margin-bottom: 20px;
+}
+
+.sectionTitle {
+  color: #FFF;
+font-family: "Roboto", sans-serif;
+font-size: 34px;
+font-style: normal;
+font-weight: 500;
+line-height: normal;
+  padding-bottom: 18px;
+}
+
+.doseCards {
+  display: flex;
+  align-items: center;
+  margin-bottom: 24px;
+  flex-wrap: wrap;
+}
+
+.doseCard {
+ border-radius: 30px;
+  background: #FFF;
+  padding: 25px;
+  width: auto;
+    min-width: 300px
+}
+
+.dosage {
+  color: #000;
+font-family: "Roboto", sans-serif;
+font-size: 60px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  margin-bottom: 10px;
+}
+
+.unit {
+  color: #000;
+font-family: "Roboto", sans-serif;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+  margin-bottom: 16px;
+}
+
+.duration {
+ color: #000;
+font-family: "Roboto", sans-serif;
+font-size: 20px;
+font-style: normal;
+font-weight: 300;
+line-height: normal;
+}
+
+.arrow {
+  color: #fff;
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.instruction {
+ color: #FFF;
+font-family: "Roboto", sans-serif;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+width: 90%;
+  margin: 0;
+}
+
+/* =========================
+   SMALL LAPTOP (1024–1199)
+   ========================= */
+
+   @media (min-width: 1199px) and (max-width: 1299px) {
+  .right {
+    padding-inline-start: 40px;
+    padding-top: 40px;
+  }
+
+  .title {
+    font-size: 40px;
+    padding-bottom: 25px;
+  }
+
+  .sectionTitle{
+    font-size: 36px;
+  }
+
+  .doseCard {
+    min-width: 200px;
+    padding: 20px;
+    width: 230px;
+  }
+
+  .dosage{
+    font-size: 36px;
+  }
+
+  .unit{
+    font-size: 22px;
+    margin-bottom: 10px;
+  }
+
+  .duration{
+    font-size: 20px;
+  }
+
+  .instruction {
+    font-size: 22px;
+  }
+}
+
+@media (min-width: 1024px) and (max-width: 1199px) {
+  .right {
+    padding-inline-start: 30px;
+    padding-top: 30px;
+  }
+
+  .title {
+    font-size: 36px;
+    padding-bottom: 20px;
+  }
+
+  .sectionTitle{
+    font-size: 30px;
+  }
+
+  .doseCard {
+    min-width: 200px;
+    padding: 20px;
+    width: 200px;
+  }
+
+  .dosage{
+    font-size: 36px;
+  }
+
+  .unit{
+    font-size: 20px;
+    margin-bottom: 10px;
+  }
+
+  .duration{
+    font-size: 18px;
+  }
+
+  .instruction {
+    font-size: 20px;
+  }
+}
+
+/* =========================
+   TABLET (768–1023)
+   ========================= */
+
+@media (min-width: 768px) and (max-width: 1023px) {
+  .right {
+    padding-inline-start: 40px;
+    padding-top: 40px;
+  }
+
+  .title {
+    font-size: 32px;
+    line-height: 40px;
+    padding-bottom: 24px;
+  }
+
+  .sectionTitle {
+    font-size: 26px;
+  }
+
+  .doseCard {
+    width: 220px;
+    padding: 22px;
+  }
+
+  .dosage {
+    font-size: 44px;
+  }
+
+  .unit {
+    font-size: 18px;
+  }
+
+  .duration {
+    font-size: 16px;
+  }
+
+  .instruction {
+    font-size: 18px;
+    width: 100%;
+  }
+}
+
+/* =========================
+   MOBILE (≤ 767)
+   ========================= */
+
+@media (max-width: 767px) {
+  .left {
+    padding-top: 40px;
+    align-items: center;
+  }
+
+  .right {
+    padding: 30px 20px;
+  }
+
+  .title {
+    font-size: 24px;
+    line-height: 30px;
+    text-align: center;
+    padding-bottom: 20px;
+  }
+
+  .sectionTitle {
+    font-size: 20px;
+    text-align: center;
+  }
+
+  .doseCards {
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .doseCard {
+    width: 100%;
+    max-width: 280px;
+    padding: 20px;
+    text-align: center;
+  }
+
+  .dosage {
+    font-size: 36px;
+  }
+
+  .unit {
+    font-size: 16px;
+  }
+
+  .duration {
+    font-size: 14px;
+  }
+
+  .arrow {
+    display: none;
+  }
+
+  .instruction {
+    font-size: 16px;
+    width: 100%;
+    text-align: center;
+  }
+
+  .doseSection{
+    margin-bottom: 0;
+  }
+
+  .cardIcon{
+  width: 100%;
+}
+}
+
+/* =========================
+   EXTRA SMALL MOBILE (≤ 480)
+   ========================= */
+
+@media (max-width: 480px) {
+  .title {
+    font-size: 22px;
+  }
+
+  .sectionTitle {
+    font-size: 18px;
+  }
+
+  .dosage {
+    font-size: 32px;
+  }
+
+  .instruction {
+    font-size: 15px;
+  }
+}

@@ -1,0 +1,252 @@
+.howTirzeeWorks {
+  background: #f8f6f4;
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    margin-bottom: 20px;
+  }
+
+  .boxImageBottom11 {
+    position: absolute;
+    top: -240px;
+    left: 0;
+    width: 726.487px;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      position: relative;
+      width: 100%;
+      top: 0;
+      height: 500px;
+      margin-top: 30px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      position: relative;
+      width: 100%;
+      top: 0;
+      height: auto;
+      margin-top: 30px;
+    }
+  }
+
+  h3 {
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 48px !important;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 65px;
+    margin-bottom: 30px !important;
+    text-align: left;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      margin-bottom: 20px !important;
+      font-size: 35px !important;
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      margin-bottom: 20px !important;
+      font-size: 25px !important;
+      line-height: 40px;
+    }
+
+    /* 135.417% */
+  }
+
+  .pera {
+    color: #222;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+    font-family: "Roboto", sans-serif;
+
+    span {
+      font-style: italic;
+      display: block;
+      margin-top: 25px;
+      font-size: 17px;
+    }
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      font-size: 16px !important;
+    }
+  }
+
+  .accordion-item {
+    border: 0 !important;
+  }
+
+  .accordianCustom {
+    .accordianCustomHeader {
+      .accordionTitle {
+        color: #222;
+        font-family: "Roboto", sans-serif;
+        font-size: 28px;
+        font-style: normal;
+        font-weight: 600;
+        line-height: normal;
+        letter-spacing: -0.28px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 18px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 16px;
+        }
+        span {
+          color: #222;
+          font-family: "Roboto", sans-serif;
+          font-size: 28px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          letter-spacing: -0.28px;
+
+          @media (min-width: 768px) and (max-width: 1100px) {
+            font-size: 18px;
+          }
+
+          @media (min-width: 0px) and (max-width: 767px) {
+            font-size: 16px;
+          }
+        }
+      }
+
+      button {
+        border: 0 !important;
+        line-height: normal;
+        color: #000 !important;
+        font-family: "Figtree-Medium";
+        font-size: 28px;
+        line-height: normal;
+        padding: 24px 0;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 16px;
+          padding: 14px 0;
+          padding-bottom: 21px !important;
+        }
+
+        @media (min-width: 0) and (max-width: 767px) {
+          font-size: 16px;
+          padding: 14px 0;
+          padding-bottom: 21px !important;
+        }
+
+        &::after {
+        }
+
+        @media (min-width: 1301px) and (max-width: 1919px) {
+          font-size: 22px;
+        }
+      }
+    }
+
+    .accordianCustomBody {
+      line-height: normal;
+      color: #000 !important;
+      font-family: "Figtree-Light";
+      font-size: 20px;
+      line-height: normal;
+      padding: 0 0 20px 0;
+      line-height: 24px; /* 133.333% */
+      letter-spacing: -0.18px;
+
+      li{
+        padding-block: 5px;
+      }
+
+     @media(min-width:768px) and (max-width:1100px) {
+      font-size: 14px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 14px;
+      }
+    }
+  }
+}
+
+:global(.urdu) {
+  .tirzeeContentSection {
+    direction: rtl;
+  }
+
+  .accordianCustom {
+    .accordianCustomBody {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 20px;
+      font-weight: 400;
+      line-height: 36px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 22px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px !important;
+      }
+    }
+
+    .accordianCustomHeader {
+      button {
+        justify-content: space-between;
+
+        &::after {
+          margin-left: 0 !important;
+        }
+
+        .accordionTitle {
+          font-family: "Jameel Noori Nastaleeq" !important;
+          font-weight: 400;
+          font-size: 30px;
+
+            @media (min-width: 768px) and (max-width: 1100px) {
+            font-size: 26px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 20px !important;
+      }
+        }
+      }
+    }
+  }
+
+  .howTirzeeWorks h3 {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    text-align: right;
+    font-size: 50px !important;
+    margin-bottom: 40px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 40px !important;
+        margin-bottom: 30px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 30px !important;
+      }
+
+  }
+  .howTirzeeWorks h2 {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    text-align: right;
+  }
+
+  .howTirzeeWorks .pera {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    font-size: 34px;
+    font-weight: 400;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 28px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 22px;
+      }
+
+  }
+}

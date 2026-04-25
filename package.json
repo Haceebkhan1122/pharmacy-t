@@ -1,0 +1,39 @@
+{
+  "name": "healthitness",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start"
+  },
+  "dependencies": {
+    "@emotion/cache": "^11.14.0",
+    "@emotion/react": "^11.14.0",
+    "@emotion/styled": "^11.14.1",
+    "@fortawesome/free-brands-svg-icons": "^7.1.0",
+    "@fortawesome/free-solid-svg-icons": "^7.1.0",
+    "@fortawesome/react-fontawesome": "^3.1.1",
+    "@mui/material": "^7.3.4",
+    "@mui/material-nextjs": "^7.3.3",
+    "@popperjs/core": "^2.11.8",
+    "axios": "^1.13.3",
+    "bootstrap": "^5.3.8",
+    "framer-motion": "^12.29.2",
+    "html-react-parser": "^5.2.8",
+    "js-cookie": "^3.0.5",
+    "next": "^15.5.6",
+    "next-intl": "^4.4.0",
+    "react": "19.1.0",
+    "react-apexcharts": "^1.8.0",
+    "react-bootstrap": "^2.10.10",
+    "react-device-detect": "^2.2.3",
+    "react-dom": "19.1.0",
+    "react-share": "^5.2.2",
+    "react-slick": "^0.31.0",
+    "react-to-print": "^3.2.0",
+    "sass": "^1.93.2",
+    "slick-carousel": "^1.8.1",
+    "swiper": "^12.0.2"
+  }
+}

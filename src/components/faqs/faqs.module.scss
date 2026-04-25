@@ -1,0 +1,240 @@
+.faqSection {
+  padding-top: 125px;
+
+  @media (min-width: 768px) and (max-width: 1100px) {
+    padding-top: 50px !important;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    padding-top: 40px !important;
+  }
+
+  .headingTop {
+    margin-bottom: 48px;
+    text-align: left;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      margin-bottom: 30px !important;
+      margin-top: 0px !important;
+      text-align: center !important;
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      margin-bottom: 30px;
+      margin-top: 10px;
+      text-align: center;
+      line-height: 40px !important;
+      flex-direction: column;
+    }
+  }
+
+  p {
+    span {
+      font-family: "Roboto", sans-serif;
+      font-size: 22px;
+
+       @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 18px;
+        }
+         @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 14px;
+        }
+    }
+  }
+
+  .accordion-item {
+    border: 0 !important;
+  }
+
+  .accordianCustom {
+    .accordianCustomHeader {
+      button {
+        border: 0 !important;
+        color: #000;
+        font-family: "Roboto", sans-serif;
+        font-size: 28px !important;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 55px; /* 196.429% */
+        padding: 24px 0;
+
+        &:focus {
+          box-shadow: initial !important;
+        }
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 20px !important;
+          padding: 14px 0;
+          padding-bottom: 21px !important;
+        }
+
+        @media (min-width: 0) and (max-width: 767px) {
+          font-size: 16px !important;
+          padding: 14px 0;
+          padding-bottom: 0 !important;
+          line-height: 30px;
+        }
+
+        &::after {
+        }
+
+        @media (min-width: 1301px) and (max-width: 1919px) {
+          font-size: 22px;
+        }
+      }
+    }
+
+    .accordianCustomBody {
+      line-height: normal;
+      padding: 0 0 20px 0;
+
+      li {
+          @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 13px;
+          line-height: 22px;
+        }
+      }
+      p {
+        color: #000;
+        font-family: "Roboto", sans-serif;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 400;
+        word-wrap: break-word;
+        line-height: normal;
+
+         @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 18px;
+        }
+         @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 14px;
+        }
+      }
+
+      li{
+         color: #000;
+        font-family: "Roboto", sans-serif;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 400;
+        word-wrap: break-word;
+        line-height: normal;
+        padding-block: 5px;
+
+         @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 18px;
+        }
+         @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 14px;
+        }
+      }
+
+      @media (min-width: 1301px) and (max-width: 1919px) {
+        font-size: 15px;
+      }
+    }
+  }
+}
+
+:global(.urdu) {
+  .faqContainer {
+    direction: rtl;
+  }
+
+  .headingTop {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    text-align: right;
+    font-size: 50px !important;
+    font-weight: 400;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 40px !important;
+        text-align: right !important;
+      }
+
+    @media (min-width: 0) and (max-width: 767px) {
+     font-size: 30px !important;
+    }
+  }
+
+  .accordianCustom {
+    .accordianCustomBody {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 30px;
+      font-weight: 400;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 22px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px !important;
+      }
+    }
+
+    .accordianCustomHeader {
+      button {
+        justify-content: space-between;
+
+        &::after {
+          margin-left: 0 !important;
+        }
+
+        .accordionTitle {
+          font-family: "Jameel Noori Nastaleeq" !important;
+          text-align: right;
+           font-size: 30px;
+           font-weight: 400;
+
+             @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 26px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 22px;
+      }
+        }
+      }
+    }
+  }
+}
+
+ .btnWrapper {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+
+
+  button {
+    width: 200px;
+    border-radius: 15px;
+    border: none;
+    outline: none;
+    font-size: 22px;
+    color: #222222;
+    font-weight: 500;
+    font-family: 'inter';
+    border: 1px solid #222222;
+    background-color: #FFF;
+     cursor: pointer;
+  transition: all 0.3s ease;
+  &:hover {
+    background: #f15938 !important;
+    color: #fff !important;
+    border: 1px solid #f15938;
+}
+
+    @media (min-width: 0) and (max-width: 767px) {
+      width: 120px;
+      font-size: 16px;
+    }
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    gap: 10px;
+  }
+
+ }

@@ -1,0 +1,211 @@
+.bannerMain {
+  position: relative;
+  height: 610px;
+  background-position: right !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+
+  @media (max-width: 991px) {
+    height: 450px;
+  }
+    @media (min-width: 1023px) and (max-width: 1300px) {
+    height: 550px;
+    min-height: 550px;
+  }
+
+  @media (max-width: 767px) {
+    height: 610px;
+    padding-block: 30px;
+  }
+
+  .imageBanner {
+    height: 100%;
+    width: 100%;
+
+    @media (max-width: 991px) {
+      height: 330px;
+    }
+
+    @media (max-width: 767px) {
+      display: none;
+    }
+  }
+
+  .content-container {
+    z-index: 33;
+    display: flex;
+    flex-direction: column;
+    justify-content: start;
+    align-items: start;
+    gap: 40px;
+    @media (max-width: 991px) {
+      gap: 30px;
+    }
+
+    @media (max-width: 767px) {
+      margin-top: 80px !important;
+      justify-content: start;
+      align-items: start;
+      gap: 22px;
+      padding-left: 20px;
+    }
+  }
+
+  h1 {
+    font-family: "Roboto", sans-serif !important;
+    color: #fff;
+    font-size: 60px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    @media (max-width: 1100px) {
+      font-size: 52px;
+      text-align: start;
+    }
+
+    @media (max-width: 991px) {
+      font-size: 48px;
+      text-align: start;
+      padding-top: 100px;
+    }
+
+    @media (max-width: 767px) {
+      font-size: 30px;
+      text-align: start;
+      padding-top: 0;
+    }
+  }
+
+  p {
+    font-family: "Roboto", sans-serif !important;
+    color: #fff;
+    font-size: 32px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    width: 90%;
+
+    @media (max-width: 991px) {
+      font-size: 28px;
+      width: 100%;
+      text-align: start;
+      margin: 10px 0 !important;
+    }
+
+    @media (max-width: 767px) {
+      font-size: 18px;
+      text-align: start;
+    }
+  }
+}
+
+:global(.urdu) {
+  .bannerMain {
+    .content-container {
+      direction: rtl;
+    }
+
+    h1 {
+      direction: rtl;
+      font-family: "Jameel Noori Nastaleeq" !important;
+      padding-right: 0;
+      font-size: 70px;
+      line-height: 90px;
+      width: 370px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        width: 100%;
+        margin-top: -130px !important;
+        font-size: 40px;
+        line-height: 60px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 100%;
+        font-size: 26px;
+      }
+
+      @media (max-width: 359px) {
+        width: 100%;
+        font-size: 22px;
+      }
+    }
+
+    p {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 36px;
+      width: 100%;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 26px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px;
+        margin-top: 0 !important;
+      }
+
+      @media (max-width: 359px) {
+        width: 100%;
+        font-size: 14px;
+      }
+    }
+
+    .text {
+      direction: rtl;
+    }
+  }
+}
+
+.wraper_arrow_top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 18px;
+  padding-top: 18px;
+  padding-right: 22px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  z-index: 1000;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px !important;
+  width: 60px !important;
+  height: 60px !important;
+  cursor: pointer;
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    width: 50px !important;
+    height: 50px !important;
+    background-color: #b3b3b3;
+  }
+
+  &.showBtnArrow {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    height: fit-content;
+    bottom: 5%;
+  }
+
+  .arrowUpSvg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cg clip-path='url(%23clip0_3377_222)'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M13.6684 20.4315L13.6684 8.2315L19.5337 13.8315L21 12.4315L12.621 4.4315L4.24202 12.4315L5.70834 13.8315L11.5736 8.2315L11.5736 20.4315L13.6684 20.4315Z' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_3377_222'%3E%3Crect width='24' height='24' fill='white' transform='translate(24 1.04907e-06) rotate(90)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+}

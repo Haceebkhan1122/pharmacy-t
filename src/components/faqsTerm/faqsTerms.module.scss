@@ -1,0 +1,444 @@
+.FaqSemoTerms {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 150px;
+    padding-bottom: 60px;
+
+    @media (min-width: 0px) and (max-width : 767px) {
+        padding-top: 0px;
+
+    }
+
+    .FaqSemoEverythingBoxx {
+
+        // width: 70%;
+        @media (min-width: 0px) and (max-width : 767px) {
+            flex-direction: column;
+        }
+
+        @media (min-width: 0px) and (max-width : 768px) {
+            // width: 92%;
+        }
+
+        .topH {
+            color: #000;
+            font-family: "Roboto", sans-serif !important;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 140%;
+            /* 33.6px */
+            letter-spacing: 0.24px;
+            margin-bottom: 60px !important;
+
+            @media (min-width: 768px) and (max-width : 1250px) {
+                font-size: 19px;
+                margin-bottom: 30px !important;
+
+            }
+
+            @media (min-width: 0px) and (max-width : 767px) {
+                margin-bottom: 0px !important;
+                font-size: 18px;
+
+
+
+            }
+
+        }
+
+        h1 {
+            color: #000;
+            font-family: "Roboto", sans-serif !important;
+            font-size: 46px !important;
+            font-style: normal;
+            font-weight: 500 !important;
+            line-height: 55px;
+            text-align: left !important;
+            margin-bottom: 0px !important;
+            display: flex;
+            justify-content: space-between;
+            padding-bottom: 0px !important;
+            margin-bottom: 60px !important;
+
+            @media (min-width: 768px) and (max-width : 1250px) {
+                font-size: 30px !important;
+                text-align: left !important;
+                line-height: 40px !important;
+
+
+            }
+
+            @media (min-width: 0px) and (max-width : 767px) {
+                margin-bottom: 30px !important;
+                flex-direction: column;
+                margin-top: 50px !important;
+
+            }
+
+            @media (min-width: 0px) and (max-width : 767px) {
+                font-size: 28px !important;
+                line-height: 40px !important;
+                text-align: center !important;
+            }
+
+            span {
+                font-size: 24px;
+                font-weight: 500;
+
+                @media (min-width: 768px) and (max-width : 1250px) {
+                    font-size: 19px;
+
+                }
+
+                @media (min-width: 0px) and (max-width : 767px) {
+                    font-size: 18px;
+
+
+
+                }
+            }
+
+            button {
+                padding-left: 0;
+            }
+        }
+
+
+
+        .accordianCustom {
+
+            h2 {
+                button {
+                    p {
+                        font-size: 28px;
+                        font-weight: 400 !important;
+
+                        @media (min-width: 768px) and (max-width : 1250px) {
+                            font-size: 17px;
+
+                        }
+
+                        @media (min-width: 0px) and (max-width : 767px) {
+                            font-size: 16px;
+
+
+                        }
+                    }
+                }
+
+                color: #000;
+                font-family: "Roboto",
+                sans-serif !important;
+                font-size: 28px !important;
+                font-style: normal;
+                font-weight: 400 !important;
+                line-height: 55px;
+                text-align: left !important;
+                margin-bottom: 0px !important;
+                display: flex;
+                justify-content: space-between;
+                padding-bottom: 0px !important;
+
+                @media (min-width: 768px) and (max-width : 1250px) {
+                    font-size: 20px;
+
+                }
+
+                @media (min-width: 0px) and (max-width : 767px) {
+                    flex-direction: column;
+
+
+                }
+
+                @media (min-width: 0px) and (max-width : 768px) {
+                    font-size: 28px !important;
+                    line-height: 40px !important;
+                    text-align: center !important;
+                }
+
+                span {
+                    font-size: 24px;
+                    font-weight: 500;
+
+                    @media (min-width: 768px) and (max-width : 1250px) {
+                        font-size: 19px;
+
+                    }
+
+                    @media (min-width: 0px) and (max-width : 767px) {
+                        font-size: 18px;
+
+
+
+                    }
+                }
+
+                button {
+                    padding-left: 0;
+
+                    &:focus {
+                        outline: 0;
+                        box-shadow: initial;
+                    }
+                }
+            }
+
+            .accordion-item {
+                border-radius: 20px !important;
+
+
+
+                button {
+                    // border-radius: 20px;
+                    // background: linear-gradient(180deg, rgba(89, 173, 237, 0.20) 0%, rgba(89, 173, 237, 0.00) 100%) !important;
+                    // backdrop-filter: blur(10px) !important;
+                }
+            }
+
+            .stylingUl {
+                flex-direction: column;
+            }
+
+            .accordianCustomBody {
+
+                line-height: normal;
+                color: #000 !important;
+                font-family: "Roboto", sans-serif !important;
+                font-size: 22px;
+                line-height: normal;
+                font-weight: 300 !important;
+                padding: 20px 0;
+
+                @media(min-width:1301px) and (max-width:1919px) {
+                    font-size: 20px;
+                }
+
+                @media (min-width: 768px) and (max-width : 1250px) {
+                    font-size: 17px;
+
+                }
+
+                @media(min-width:0px) and (max-width:767px) {
+                    font-size: 16px;
+                    // padding-top: 0;
+                }
+
+                h6 {
+                    display: block;
+                    color: #000;
+                    font-size: 22px;
+                    font-style: normal;
+                    font-weight: 400;
+                    font-family: "Roboto", sans-serif;
+                    line-height: 140%;
+                    /* 36.4px */
+                    letter-spacing: 0.26px;
+                    margin-top: 10px !important;
+                    margin-bottom: 10px !important;
+
+                    @media (min-width: 768px) and (max-width : 1250px) {
+                        font-size: 16px;
+
+                    }
+
+                    @media (min-width: 0px) and (max-width : 767px) {
+                        font-size: 15px;
+
+                    }
+                }
+
+                b {
+                    display: block;
+                    color: #000;
+                    font-size: 22px;
+                    font-style: normal;
+                    font-weight: 600;
+                    font-family: "Roboto", sans-serif;
+                    line-height: 140%;
+                    /* 36.4px */
+                    letter-spacing: 0.26px;
+                    margin-top: 10px !important;
+                    margin-bottom: 10px !important;
+
+                    @media (min-width: 768px) and (max-width : 1250px) {
+                        font-size: 19px;
+
+                    }
+
+                    @media (min-width: 0px) and (max-width : 767px) {
+                        font-size: 15px;
+
+                    }
+                }
+
+                ul {
+                    li {
+                        color: #222;
+                        font-family: "Roboto", sans-serif;
+                        font-size: 22px;
+                        font-style: normal;
+                        font-weight: 400;
+                        line-height: 34px;
+
+                        @media (min-width: 768px) and (max-width : 1250px) {
+                            font-size: 19px;
+
+                        }
+
+                        @media (min-width: 0px) and (max-width : 767px) {
+                            line-height: 26px;
+                            font-size: 15px;
+
+                        }
+
+                        ul {
+                            li {
+                                margin-top: 0;
+                            }
+                        }
+                    }
+                }
+
+                p {}
+
+                ul {
+                    li {
+                        margin-top: 10px;
+                    }
+                }
+            }
+        }
+    }
+}
+
+.boxHeading {
+    h5 {
+        font-weight: 600 !important;
+
+    }
+
+    p {
+        margin-bottom: 60px;
+
+        @media (min-width: 0px) and (max-width : 767px) {
+            margin-bottom: 30px;
+
+        }
+    }
+}
+
+.botText {
+    margin-top: 60px !important;
+
+
+    b {
+        display: block;
+        color: #000;
+        font-family: "Roboto",
+            sans-serif;
+        font-size: 24px;
+        font-style: normal;
+        line-height: 140%;
+        /* 33.6px */
+        letter-spacing: 0.24px;
+        margin-bottom: 20px !important;
+
+        @media (min-width: 768px) and (max-width : 1250px) {
+            font-size: 19px;
+
+        }
+
+        @media (min-width: 0px) and (max-width : 767px) {
+            font-size: 18px;
+
+        }
+    }
+
+    p {
+        color: #000;
+        font-family: "Roboto",
+            sans-serif;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 140%;
+        /* 33.6px */
+        letter-spacing: 0.24px;
+
+        @media (min-width: 768px) and (max-width : 1250px) {
+            font-size: 19px;
+
+        }
+
+        @media (min-width: 0px) and (max-width : 767px) {
+            font-size: 18px;
+
+        }
+    }
+
+    ul {
+        margin-top: 20px;
+
+        li {
+            margin-bottom: 15px;
+            color: #000;
+            font-family: "Roboto",
+                sans-serif;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 140%;
+            /* 33.6px */
+            letter-spacing: 0.24px;
+
+            @media (min-width: 768px) and (max-width : 1250px) {
+                font-size: 19px;
+
+            }
+
+            @media (min-width: 0px) and (max-width : 767px) {
+                font-size: 18px;
+
+            }
+        }
+    }
+}
+
+.box01 {
+    margin-top: 50px !important;
+
+    img {
+        margin-bottom: 10px;
+    }
+}
+
+:global(.urdu) .FaqSemoEverything {
+
+    p {
+        font-family: 'Jameel Noori Nastaleeq' !important;
+
+    }
+
+    h2 {
+        font-family: 'Jameel Noori Nastaleeq' !important;
+
+    }
+
+    .FaqSemoEverythingHeading {
+        text-align: right !important;
+
+
+    }
+}
+
+:global(.urdu) {
+    .accordianCustomBody {
+        padding-right: 15px !important;
+        text-align: right;
+        font-family: 'Jameel Noori Nastaleeq' !important;
+        direction: rtl;
+    }
+}

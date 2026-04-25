@@ -1,0 +1,305 @@
+  .outerFrameSemP {
+    padding-block: 125px;
+  }
+
+  .containerSemP {
+    display: flex;
+    overflow: visible;
+    gap: 0;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .cardTitleSemP {
+    width: 550px;
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 60px;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      font-size: 26px !important;
+      line-height: 40px !important;
+      width: 100% !important;
+    }
+
+    @media(min-width:0px) and (max-width:767px) {
+      font-size: 25px;
+      line-height: 50px;
+      width: 100%;
+    }
+
+    /* 125% */
+  }
+
+  /* LEFT area */
+  .leftSemP {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .leftInnerSemP {
+    position: relative;
+    width: 100%;
+    max-width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .imageMaskSemP {
+    width: 100%;
+    height: 612px;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    @media(min-width:768px) and (max-width:1100px) {
+      // display: none;
+      height: 400px;
+    }
+
+    @media(min-width:0px) and (max-width:767px) {
+      height: auto;
+      margin-bottom: 30px;
+      width: 90%;
+      margin-right: 12px;
+    }
+  }
+
+  .imageMaskSemP img {
+    width: 100%;
+    height: 612px;
+
+     @media(min-width:768px) and (max-width:1100px) {
+      height: 100%;
+    }
+
+    @media(min-width:0px) and (max-width:767px) {
+      height: auto;
+      margin-bottom: 30px;
+
+
+    }
+  }
+
+  /* RIGHT card */
+  .cardSemP {
+    width: 100%;
+    flex-shrink: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+
+    @media (min-width: 0) and (max-width: 767px) {
+      display: block;
+
+    }
+  }
+
+  .cardTitleSemP {
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 65px; /* 135.417% */
+    width: 600px;
+
+    @media(min-width:0px) and (max-width:767px) {
+      font-size: 25px;
+      line-height: 40px;
+      width: 100%;
+
+
+    }
+  }
+
+  .cardDescriptionSemP {
+    margin-top: 34px !important;
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+
+    span {
+      color: #222;
+      font-family: "Roboto", sans-serif;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 600;
+      line-height: 32px; /* 133.333% */
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 18px;
+      }
+
+       @media (min-width: 0px) and (max-width: 767px) {
+         font-size: 16px;
+        }
+    }
+
+     @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 16px;
+        line-height: normal;
+      }
+
+    @media(min-width:0px) and (max-width:767px) {
+      font-size: 18px;
+      margin-top: 20px !important;
+
+    }
+  }
+
+  .cardFooterSemP {
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    line-height: 32px;
+    margin-top: 34px !important;
+
+     @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 16px;
+        line-height: normal;
+        margin-top: 20px !important;
+      }
+
+     @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 16px;
+        }
+
+    span {
+      color: #222;
+ font-family: "Roboto", sans-serif;
+font-size: 24px;
+font-style: normal;
+font-weight: 600;
+line-height: 32px;
+
+ @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 18px;
+      }
+
+ @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 16px;
+        }
+    }
+  }
+
+  .cardContainerSemP {
+    padding-left: 0 !important;
+  }
+
+  @media (max-width: 1100px) {
+    .cardSemP {
+      width: 100% !important;
+      height: auto !important;
+      padding: 0px !important;
+      display: block !important;
+
+    }
+
+    .cardDescriptionSemP {
+      margin-top: 10px !important;
+    }
+
+    .cardFooterSemP {}
+  }
+
+  @media (max-width: 768px) {
+    .outerFrameSemP {
+      padding: 30px 0px;
+    }
+
+    .cardDescriptionSemP {
+      font-size: 16px;
+    }
+
+    .leftSemP {
+      // display: none;
+    }
+
+    .containerSemP {
+      border-radius: 18px;
+    }
+
+    .cardContainerSemP {
+      padding-left: 12px !important;
+    }
+
+    .cardSemP {
+      border-radius: 18px;
+      padding: 28px;
+      width: 320px;
+      height: 590px;
+      display: flex;
+      padding: 15px;
+
+      @media(min-width:0px) and (max-width:767px) {
+        width: 100%;
+        height: auto;
+        padding: 0px;
+        display: block;
+
+      }
+    }
+  }
+
+  :global(.urdu) {
+    .cardSemP {
+      direction: rtl;
+    }
+
+    .cardTitleSemP {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 50px;
+
+       @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 30px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 30px !important;
+      }
+    }
+
+    .cardDescriptionSemP {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 24px;
+      line-height: 42px;
+      margin-top: 20px !important;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 18px !important;
+        line-height: 26px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px !important;
+      }
+    }
+
+    .cardFooterSemP {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 24px;
+      line-height: 42px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+         font-size: 18px !important;
+        line-height: 26px;
+        margin-top: 10px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px;
+        margin-top: 10px !important;
+      }
+    }
+  }

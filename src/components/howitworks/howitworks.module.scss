@@ -1,0 +1,796 @@
+/* howitworks.module.scss */
+
+.howitworks {
+  background: rgba(235, 243, 251, 0.80);
+  padding-block: 100px;
+  margin-top: 100px;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 16px;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 24px;
+
+  .title {
+    color: #000;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin-bottom: 20px !important;
+  }
+
+  .desc {
+    color: #222;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+  }
+}
+
+.cta {
+  display: flex;
+  width: 340px;
+  height: 60px;
+  padding: 13px 40px;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  border-radius: 20px;
+  background:
+    linear-gradient(
+      180deg,
+      rgba(225, 170, 77, 0) 0%,
+      rgba(225, 170, 77, 0.4) 118.33%
+    ),
+    linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee6a3d;
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  border: none;
+  outline: none;
+  margin-bottom: 60px;
+   cursor: pointer;
+  transition: all 0.3s ease;
+  border: 0.5px solid #f15938;
+  &:hover {
+    background: #fff !important;
+    color: #f15938 !important;
+    border: 0.5px solid #f15938;
+}
+}
+
+/* ---------- TOP STATS ROW ---------- */
+.statsRow {
+  display: flex;
+  // gap: 24px;
+  margin-bottom: 34px;
+}
+
+/* each card column */
+.cardCol {}
+
+/* common card */
+.statCard {
+  position: relative;
+  border-radius: 6px;
+  padding: 40px;
+  min-height: 500px;
+  overflow: visible;
+  background: #fff;
+  box-shadow: none;
+}
+
+/* color variants */
+.statCard[data-theme="pink"] {
+ background: linear-gradient(0deg, #F7E3DF 0%, #F7E3DF 100%), rgba(245, 219, 213, 0.60);
+  border-radius: 4px;
+}
+
+.statCard[data-theme="blue"] {
+  background: linear-gradient(0deg, #DAE4EE 0%, #DAE4EE 100%), rgba(245, 219, 213, 0.60);
+  border-radius: 4px;
+}
+
+/* text block */
+.statInner {
+  max-width: 64%;
+  display: flex;
+  align-items: start;
+  flex-direction: column;
+  height: 400px;
+  justify-content: space-between;
+}
+
+.statContentContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* big percentage / heading */
+.statValue {
+  margin: 0;
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 65px !important;
+  font-style: normal;
+  font-weight: 400 !important;
+  line-height: normal;
+  margin-bottom: 20px !important;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 35px !important;
+    margin-bottom: 0 !important;
+
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 34px !important;
+    margin-bottom: 0 !important;
+  }
+}
+
+/* smaller lead text */
+.statLead {
+  margin-top: 12px;
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px !important;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  width: 318px;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    margin-bottom: 16px !important;
+    font-size: 16px !important;
+    width: auto;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    margin-bottom: 20px !important;
+    font-size: 16px !important;
+    width: 95%;
+
+  }
+}
+
+.statLeadSmall {
+  margin-top: 12px;
+  font-size: 20px;
+  font-weight: 300 !important;
+  color: #222;
+  font-family: "Roboto", sans-serif;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 18px !important;
+    margin-bottom: 16px !important;
+
+
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 14px !important;
+    margin-bottom: 20px !important;
+  }
+}
+
+/* small note text */
+.statNote {
+  margin-top: 18px;
+  color: rgba(0, 0, 0, 0.70);
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 14px;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 14px !important;
+  }
+}
+
+/* bottom image container overlapping */
+.bottomImageWrap {
+  position: absolute;
+  right: 0px;
+  bottom: 0px;
+  pointer-events: none;
+  display: flex;
+  align-items: flex-end;
+}
+
+/* small inner wrapper to control image size */
+.bottomImageInner {
+  width: 254px;
+  height: 316px;
+
+}
+
+/* image style (left card uses this - positioned towards bottom right) */
+.bottomImage {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.bottomImageRight {
+  // display: block;
+  width: 254px;
+  height: 316px;
+  // object-fit: contain;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    height: auto;
+  }
+}
+
+/* ---------- CTA BAR ---------- */
+.ctaRow {
+  margin-top: 30px;
+}
+
+.ctaCard {
+  background: rgba(255, 192, 130, 0.40);
+  position: relative;
+  padding: 34px 0px 0px 0px;
+  height: 380px !important;
+}
+
+/* left CTA text + button */
+.ctaContent {
+  max-width: 68%;
+  z-index: 3;
+}
+
+.ctaTitle {
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 65px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  width: 582px;
+  margin-bottom: 8px !important;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 34px !important;
+    width: 382px;
+    text-align: center;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 34px !important;
+    width: auto;
+    text-align: center;
+
+
+  }
+}
+
+.desc1 {
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 50px !important;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 20px !important;
+    width: 382px;
+    text-align: center;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 16px !important;
+    width: auto;
+    text-align: center;
+  }
+}
+
+.desc2 {
+  color: rgba(0, 0, 0, 0.70);
+  font-family: "Roboto", sans-serif;
+  font-size: 16px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  margin-bottom: 50px !important;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 15px !important;
+    width: 382px;
+    text-align: center;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 14px !important;
+    width: auto;
+    margin-bottom: 10px !important;
+    text-align: center;
+  }
+}
+
+/* button look */
+.ctaButton {
+  background: #fff;
+  color: #222;
+  border: 0;
+  font-size: 14px;
+  border-radius: 0;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  display: flex;
+  height: 60px;
+  padding: 14px 27px;
+  align-items: center;
+  gap: 10px;
+  color: #1A1A1A;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 341px;
+  transition: 0.5s;
+  text-wrap-mode: nowrap;
+
+  &:hover {
+    background-color: #f59c88;
+  }
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 16px !important;
+    width: 270px;
+    height: 50px;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 16px !important;
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+  }
+}
+
+/* arrow inside button */
+.ctaArrow {
+  display: inline-block;
+  transform: translateY(-1px);
+}
+
+/* right image region contains round background svg + doctor */
+.ctaImageWrap {
+  position: absolute;
+  right: 0px;
+  bottom: 0 !important;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 2;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* round background svg sits behind doctor */
+.roundBg {
+  position: absolute;
+  right: 14%;
+  top: 8%;
+  width: 62%;
+  opacity: 0.18;
+}
+
+.roundSvg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* doctor image */
+.doctorWrap {
+  position: relative;
+  right: 0px;
+  width: 100%;
+}
+
+.doctorImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 992px) {
+  .statInner {
+    max-width: 100%;
+    height: 320px;
+  }
+
+  .bottomImageInner {
+    width: 140px;
+    height: 175px;
+
+  }
+
+  // .bottomImageInnerRight {
+  //   width: 140px;
+  //   height: 186px;
+  // }
+
+  .ctaContent {
+    max-width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    justify-content: center;
+  }
+
+  .ctaCard {
+    padding: 26px;
+    min-height: 150px;
+
+    .h-100 {
+      @media (min-width: 0) and (max-width: 767px) {
+        height: auto !important;
+
+      }
+    }
+  }
+
+  .doctorWrap {
+    width: 220px;
+    right: 18px;
+    transform: translateY(6px);
+  }
+}
+
+@media (max-width: 768px) {
+  .statsRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .statNote {
+    width: 60%;
+  }
+
+  .statCard {
+    padding: 22px;
+    min-height: 220px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .bottomImageWrap {
+    right: 0px;
+    // bottom: -10px;
+  }
+
+  .bottomImageRight {
+    height: 186px;
+    width: 100%;
+  }
+
+  .ctaCard {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 20px 0px 20px;
+    // min-height: 200px;
+    height: auto !important;
+
+    .h-100 {
+      @media (min-width: 0) and (max-width: 767px) {
+        height: auto !important;
+
+      }
+    }
+  }
+
+  .ctaContent {
+    max-width: 100%;
+    margin-bottom: 16px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+
+  .ctaImageWrap {
+    position: relative;
+    width: 100%;
+    justify-content: flex-end;
+    height: auto;
+  }
+
+  .doctorWrap {
+    width: 100%;
+    right: 0;
+    transform: translateY(0);
+  }
+
+  .doctorImage {
+    width: 100%;
+    height: 220px;
+    display: block;
+    object-fit: cover;
+
+  }
+
+  .roundBg {
+    right: 6%;
+    top: -8%;
+    width: 50%;
+    opacity: 0.12;
+  }
+}
+
+@media (max-width: 420px) {
+  .statValue {
+    font-size: 36px;
+  }
+
+  .ctaTitle {
+    font-size: 20px;
+  }
+}
+
+:global(.urdu) {
+  .statCard {
+    direction: rtl;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      padding: 10px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      padding: 10px;
+    }
+
+    .statValue {
+      font-family: "Jameel Noori Nastaleeq" !important;
+
+    }
+
+    .statLead {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 30px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 18px !important;
+        width: 90%;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px !important;
+        width: 90%;
+      }
+    }
+
+    .statLeadSmall {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+    }
+
+    .statNote {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      padding-left: 25px;
+      font-size: 20px;
+      font-weight: 400;
+
+      @media(min-width:768px) and (max-width:992px) {
+        padding-left: 10px;
+        font-size: 14px;
+      }
+
+      @media(min-width:0px) and (max-width:767px) {
+        padding-left: 0px;
+      }
+
+    }
+  }
+
+  .doctorWrap {
+    transform: scaleX(-1);
+  }
+
+  .bottomImageWrap {
+    left: 0;
+    right: unset;
+  }
+
+  .secondImage {
+    transform: scaleX(-1);
+  }
+
+  .ctaCard {
+    direction: rtl;
+    padding-bottom: 0;
+
+    .ctaTitle {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 40px;
+      width: 380px;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        width: 100%;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 100%;
+      }
+    }
+
+    .ctaButton {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 22px;
+      font-weight: 400;
+      width: auto;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 18px !important;
+        width: auto !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {}
+    }
+
+  }
+}
+
+@media (min-width: 768px) and (max-width: 991px) {
+ .howitworks{
+  padding-block: 70px;
+  margin-top: 70px;
+
+    .ctaImageWrap{
+      height: 100%;
+    }
+
+    .doctorWrap{
+      // right: -50px;
+      height: 100%;
+      width: 100%;
+    }
+  
+    .doctorImage{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .howitworks{
+    
+
+    .ctaImageWrap{
+      height: 100%;
+    }
+
+    .doctorWrap{
+      // right: -50px;
+      height: 100%;
+      width: 100%;
+    }
+  
+    .doctorImage{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+
+}
+
+@media (min-width: 1100px) and (max-width: 1400px) {
+    .howitworks{
+
+    .ctaImageWrap{
+      height: 100%;
+      bottom: 7px;
+
+      @media (min-width: 1100px) and (max-width: 1400px) {
+        bottom: 5px;
+      }
+    }
+
+    .doctorWrap{
+      // right: -50px;
+      height: 100%;
+      width: 100%;
+    }
+  
+    .doctorImage{
+      height: 100%;
+      width: 100%;
+      object-fit: cover;
+    }
+  }
+  }
+
+
+  @media (max-width: 991px) {
+
+  .header .title {
+    font-size: 36px;
+  }
+
+  .header .desc {
+    font-size: 18px;
+    line-height: 28px;
+    margin-top: 16px;
+  }
+
+  .cta {
+    width: 280px;
+    height: 54px;
+    font-size: 20px;
+    padding: 12px 32px;
+    margin-bottom: 40px;
+    border-radius: 18px;
+  }
+}
+
+
+@media (max-width: 576px) {
+
+  .howitworks{
+   padding-block: 50px;
+   margin-top: 50px;
+  }
+
+  .header .title {
+    font-size: 26px;
+    line-height: 1.3;
+  }
+
+  .header .desc {
+    font-size: 16px;
+    line-height: 22px;
+    margin-top: 12px;
+    padding-inline: 10px;
+  }
+
+  .cta {
+    width: 100%;
+    max-width: 260px;
+    height: 48px;
+    font-size: 16px;
+    padding: 10px 24px;
+    margin-bottom: 30px;
+    border-radius: 16px;
+  }
+}

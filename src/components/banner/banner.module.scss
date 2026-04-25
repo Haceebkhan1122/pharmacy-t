@@ -1,0 +1,1170 @@
+.bannerMain {
+  position: relative;
+  height: 700px;
+  background-position: right !important;
+  background-repeat: no-repeat !important;
+  background-size: cover !important;
+  min-height: 700px;
+
+  @media (min-width: 1301px) and (max-width: 1400px) {
+    min-height: 700px;
+    height: 700px;
+  }
+
+  
+  @media (min-width: 1201px) and (max-width: 1300px) {
+    height: 550px;
+    min-height: 550px;
+  }
+
+  @media (min-width: 1024px) and (max-width: 1200px) {
+    min-height: 500px;
+    height: 500px;
+  }
+
+  @media (min-width: 768px) and (max-width: 1023px) {
+    min-height: 450px !important;
+    height: 450px !important;
+    background-position: bottom !important;
+  }
+
+  @media (max-width: 767px) {
+    padding-top: 100px;
+    height: auto;
+    min-height: 700px;
+    background-color: #fffafa;
+    padding-left: 0;
+    padding-right: 0;
+    background-position: center bottom !important;
+    background-repeat: no-repeat !important;
+  }
+
+  .content-container {
+    z-index: 33;
+    @media (min-width: 0px) and (max-width: 767px) {
+      padding-left: 15px;
+      padding-right: 15px;
+    }
+  }
+
+  h1 {
+    font-family: "Roboto", sans-serif !important;
+    color: #222;
+    font-size: 50px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    padding-right: 10px;
+    
+  @media (min-width: 1301px) and (max-width: 1400px) {
+     font-size: 40px;
+  }
+  @media (min-width: 1201px) and (max-width: 1300px) {
+     font-size: 40px;
+     line-height: 40px;
+
+  }
+  @media (min-width: 1024px) and (max-width: 1200px) {
+     font-size: 35px;
+     line-height: 40px;
+
+  }
+    @media (min-width: 768px) and (max-width: 1023px) {
+      font-size: 32px;
+      line-height: 40px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      font-size: 32px;
+      line-height: 35px;
+    }
+
+    span {
+      color: #ee730a;
+      font-family: "Roboto", sans-serif !important;
+      font-size: 54px;
+      font-style: normal;
+      font-weight: 700;
+      line-height: normal;
+
+      @media (min-width: 1200px) and (max-width: 1300px) {
+        font-size: 40px;
+      }
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 30px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 32px;
+      }
+    }
+  }
+
+  p {
+    color: #fff;
+    font-family: "Roboto", sans-serif !important;
+    font-size: 26px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 25px 0 !important;
+    width: 80%;
+     @media (min-width: 1301px) and (max-width: 1400px) {
+     font-size: 20px;
+  }
+    @media (min-width: 1024px) and (max-width: 1300px) {
+      margin: 9px 0 !important;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    @media (min-width: 768px) and (max-width: 1023px) {
+      margin: 15px 0 !important;
+      font-size: 16px;
+      width: 100%;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      margin: 10px 0 !important;
+      font-size: 18px;
+      width: 100%;
+    }
+  }
+
+  .buttonBuy {
+    display: flex;
+    height: 60px;
+    padding: 13px 40px;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    border-radius: 20px;
+    background: linear-gradient(180deg,
+        rgba(225, 170, 77, 0) 0%,
+        rgba(225, 170, 77, 0.4) 118.33%),
+      linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee6a3d;
+    color: #fff;
+    font-family: "Roboto", sans-serif !important;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    line-height: normal;
+    border: 0;
+    transition: 0.5s;
+    margin-bottom: 16px;
+    cursor: pointer;
+         @media (min-width: 1301px) and (max-width: 1400px) {
+     font-size: 18px;
+      width: auto;
+      padding: 14px 13px;
+      border-radius: 10px;
+      height: 50px;
+  }
+    @media (min-width: 1201px) and (max-width: 1300px) {
+      font-size: 18px;
+      width: auto;
+      padding: 14px 13px;
+      border-radius: 10px;
+      height: 50px;
+    }
+
+    @media (min-width: 1024px) and (max-width: 1200px) {
+      font-size: 16px;
+      width: auto;
+      padding: 14px 13px;
+      border-radius: 10px;
+      height: 50px;
+    }
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      font-size: 16px;
+      width: auto;
+      padding: 13px 10px;
+      border-radius: 10px;
+      height: 45px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      font-size: 16px;
+      width: auto;
+      padding: 13px 10px;
+      border-radius: 10px;
+      height: 40px;
+    }
+
+    svg {
+      @media (min-width: 0px) and (max-width: 1100px) {
+        width: 24px;
+        height: 24px;
+      }
+    }
+  }
+
+  .boxBottomBanner {
+    position: absolute;
+    bottom: 0;
+    display: flex;
+    gap: 60px;
+    align-items: end;
+    align-items: center;
+
+    @media (max-width: 1450px) {
+      width: 100%;
+      gap: 20px;
+    }
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      gap: 10px;
+      // position: relative;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      gap: 6px;
+      width: 100%;
+      // position: relative;
+    }
+
+    .boxBanner {
+      width: 515px;
+      height: 200px;
+      flex-shrink: 0;
+      border-radius: 0 80px 0 0;
+      background: rgba(255, 255, 255, 0.9);
+      display: flex;
+      align-items: center;
+
+      @media (max-width: 1400px) {
+        width: 36%;
+        height: 200px;
+      }
+
+      @media (min-width: 1537px) and (max-width: 1920px) {
+        width: 52%;
+      }
+
+      @media (min-width: 1920px) and (max-width: 2048px) {
+        width: 62%;
+      }
+
+      @media (min-width: 2048px) and (max-width: 2304px) {
+        width: 68%;
+      }
+
+      @media (min-width: 2304px) and (max-width: 3072px) {
+        width: 110%;
+      }
+
+      @media (min-width: 3072px) and (max-width: 3300px) {
+        width: 112%;
+      }
+
+      @media (min-width: 3073px) and (max-width: 4608px) {
+        width: 180%;
+      }
+
+      @media (min-width: 4609px) and (max-width: 7000px) {
+        width: 280%;
+      }
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        width: 35%;
+        border-radius: 0 40px 0 0;
+        height: 140px;
+        padding: 0 0 0 10px;
+        text-align: end;
+        padding-right: 12px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 50%;
+        border-radius: 0 40px 0 0;
+        height: 100px;
+        padding: 0 10px 0 10px;
+      }
+
+      .boxbg {
+        width: 300px;
+        margin-left: auto;
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 200px;
+        }
+      }
+
+      img {
+        width: 50px;
+        height: 50px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          width: 25px;
+          height: 25px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 25px;
+          height: 25px;
+        }
+      }
+
+      // background: #ccc;
+      .zind {
+        z-index: 99;
+        position: relative;
+        width: 100%;
+
+        span {
+          color: #222;
+          font-family: "Roboto", sans-serif;
+          font-size: 15px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 32px;
+
+          @media (min-width: 768px) and (max-width: 1100px) {
+            font-size: 12px;
+            line-height: 22px;
+          }
+
+          @media (min-width: 0px) and (max-width: 767px) {
+            font-size: 8px;
+            line-height: 18px;
+          }
+        }
+      }
+
+      .boxImageBottom {
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+
+      p {
+        color: #fff;
+        font-family: "Roboto", sans-serif;
+        color: #222;
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: 32px;
+        /* 133.333% */
+        margin: 20px 0 0 0 !important;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          margin: 10px 0 0 0 !important;
+          font-size: 14px;
+          line-height: 22px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          margin: 10px 0 0 0 !important;
+          font-size: 14px;
+          line-height: 18px;
+        }
+
+        span {}
+      }
+
+      .button1 {
+        color: #fff;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        display: flex;
+        height: 60px;
+        padding: 14px 27px;
+        align-items: center;
+        gap: 10px;
+        border-radius: 10px;
+        background: linear-gradient(269deg,
+            rgba(255, 255, 255, 0) 0.51%,
+            rgba(255, 255, 255, 0.35) 99.49%),
+          #6eca0d;
+        background-blend-mode: soft-light, normal;
+        border: 0;
+      }
+
+      .button2 {
+        border: 0;
+        color: #fff;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+
+        font-size: 24px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        display: flex;
+        height: 60px;
+        padding: 14px 27px;
+        align-items: center;
+        gap: 10px;
+        border-radius: 10px;
+        background: #000;
+        background-blend-mode: soft-light, normal;
+      }
+    }
+
+    .boxBanner01 {
+      width: 280px;
+      height: 180px;
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 15px;
+      flex-shrink: 0;
+      border-radius: 40px;
+      background: rgba(255, 255, 255, 0.35);
+      -webkit-backdrop-filter: blur(20px);
+      backdrop-filter: blur(20px);
+      justify-content: center;
+      text-align: center;
+      align-items: center;
+      flex-direction: column;
+
+      @media (max-width: 1450px) {
+        width: 20%;
+      }
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        width: 150px;
+        height: 120px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 10px;
+        flex-shrink: 0;
+        border-radius: 20px;
+        background: rgba(255, 255, 255, 0.35);
+        -webkit-backdrop-filter: blur(20px);
+        backdrop-filter: blur(20px);
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 38%;
+        height: 70px;
+        display: flex;
+        justify-content: center;
+        align-items: flex-start;
+        gap: 5px;
+        flex-shrink: 0;
+        border-radius: 10px;
+        background: rgba(255, 255, 255, 0.35);
+        -webkit-backdrop-filter: blur(20px);
+        backdrop-filter: blur(20px);
+        justify-content: center;
+        text-align: center;
+        align-items: center;
+        flex-direction: column;
+        position: relative;
+        left: 23px;
+      }
+
+      h3 {
+        color: #fff;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+        font-size: 70px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 30px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 20px;
+        }
+      }
+
+      p {
+        color: #fff;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+        margin: 0 !important;
+        font-size: 26px;
+        font-style: normal;
+        font-weight: 500;
+        line-height: normal;
+        text-wrap-mode: nowrap;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 16px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 14px;
+        }
+      }
+    }
+
+    .boxBanner02 {
+      cursor: pointer;
+      display: flex;
+      border-radius: 35px;
+      background: linear-gradient(180deg,
+          rgba(225, 170, 77, 0) 0%,
+          rgba(225, 170, 77, 0.4) 118.33%),
+        linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee730a;
+      align-items: center;
+      padding: 7px;
+      gap: 18px;
+      height: 180px;
+
+      @media (max-width: 1450px) {
+        width: 36%;
+      }
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        border-radius: 20px;
+        height: fit-content !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        // display: none;
+        width: 150px;
+        gap: 5px;
+
+        border-radius: 8px;
+        padding: 4px;
+        gap: 2px;
+        height: auto;
+      }
+
+      img {
+        @media (min-width: 768px) and (max-width: 1100px) {
+          width: 90px;
+          height: 100px;
+        }
+      }
+
+      .boxImageBottom1 {
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 60px;
+          height: 60px;
+          display: none;
+        }
+      }
+
+      .boxleft {}
+
+      .boxright {
+        h5 {
+          color: #fff;
+          font-family: "Roboto", sans-serif;
+          font-size: 25px;
+          font-style: normal;
+          font-weight: 700;
+          line-height: normal;
+          text-transform: uppercase;
+          // width: unset !important;
+
+          @media (min-width: 768px) and (max-width: 1100px) {
+            font-size: 20px;
+          }
+
+          @media (min-width: 0px) and (max-width: 767px) {
+            font-size: 12px;
+          }
+
+          @media (max-width: 1450px) {
+            font-size: 20px;
+            width: fit-content !important;
+          }
+        }
+
+        p {
+          color: #fff;
+          font-family: "Roboto", sans-serif;
+          margin: 0 0 0 0 !important;
+          font-size: 18px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          margin-top: 10px !important;
+
+          @media (max-width: 1450px) {
+            font-size: 20px;
+            width: fit-content !important;
+          }
+
+          @media (min-width: 768px) and (max-width: 1100px) {
+            font-size: 14px;
+          }
+
+          @media (min-width: 0px) and (max-width: 767px) {
+            font-size: 8px;
+            line-height: 13px;
+            width: 126px;
+            margin: 1px 0 0 0 !important;
+          }
+        }
+      }
+
+      svg {
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 20px;
+          height: 20px;
+        }
+      }
+    }
+  }
+
+  .boxBanner02 {
+    cursor: pointer;
+    display: flex;
+    border-radius: 40px;
+    background: linear-gradient(180deg,
+        rgba(225, 170, 77, 0) 0%,
+        rgba(225, 170, 77, 0.4) 118.33%),
+      linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee730a;
+    align-items: center;
+    padding: 10px;
+    gap: 10px;
+    height: 180px;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      display: none;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      width: 93%;
+      padding: 7px;
+      gap: 10px;
+      height: auto;
+      position: absolute;
+      bottom: -134px;
+      left: 15px;
+      height: 119px;
+      border-radius: 25.053px;
+    }
+
+    .boxImageBottom1 {
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 106px;
+        height: 106px;
+        display: block;
+      }
+    }
+
+    .boxleft {}
+
+    .boxright {
+      h5 {
+        color: #fff;
+        font-family: "Roboto", sans-serif;
+        font-size: 25px;
+        font-style: normal;
+        font-weight: 700;
+        line-height: normal;
+        text-transform: uppercase;
+        width: 230px;
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 20.042px;
+          width: 100%;
+        }
+      }
+
+      p {
+        color: #fff;
+        font-family: "Roboto", sans-serif;
+        margin: 10px 0 0 0 !important;
+        font-size: 12.526px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        width: 250px;
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          color: #fff;
+          font-family: "Roboto", sans-serif;
+          font-size: 12.526px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: normal;
+          width: 100%;
+          margin: 1px 0 0 0 !important;
+        }
+      }
+    }
+
+    svg {
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 30px;
+        height: 30px;
+        position: relative;
+        // right: 30px;
+      }
+    }
+  }
+  .imageBanner{
+    position: absolute;
+    bottom: 0;
+    object-fit: contain;
+    object-position: bottom;
+    height: 100%;
+
+     @media (min-width: 1201px) and (max-width: 1300px) {
+      height: 80%;
+     }
+
+     @media (min-width: 1024px) and (max-width: 1200px) {
+      height: 80%;
+     }
+     @media (min-width: 768px) and (max-width: 1023px) {
+      object-fit: unset;
+      height: 80%;
+    }
+
+      @media (max-width: 767px) {
+        display: none;
+      }
+  }
+}
+
+:global(.urdu) {
+  .bannerMain {
+    .content-container {
+      direction: rtl;
+    }
+
+    .boxright h5 {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 32px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 20px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 20px !important;
+      }
+    }
+
+    .boxright {
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 40%;
+      }
+    }
+
+    .boxright p {
+      font-size: 20px !important;
+      width: 190px;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 14px !important;
+        margin: 0 !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 14px !important;
+        width: 160px;
+      }
+    }
+
+    .boxBanner {
+      p {
+        font-family: "Jameel Noori Nastaleeq" !important;
+        font-size: 30px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 18px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 13px;
+          margin-top: 0 !important;
+        }
+      }
+
+      span {
+        font-family: "Jameel Noori Nastaleeq" !important;
+        font-size: 18px;
+      }
+    }
+
+    h1 {
+      direction: rtl;
+      font-family: "Jameel Noori Nastaleeq" !important;
+      padding-right: 0;
+      font-size: 70px;
+      line-height: 90px;
+      width: 370px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        width: 100%;
+        margin-top: -130px !important;
+        font-size: 40px;
+        line-height: 60px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 100%;
+        font-size: 26px;
+      }
+
+      @media (max-width: 359px) {
+        width: 100%;
+        font-size: 22px;
+      }
+
+      span {
+        padding-left: 10px;
+      }
+    }
+
+    p {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 36px;
+      width: 100%;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 26px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px;
+        margin-top: 0 !important;
+      }
+
+      @media (max-width: 359px) {
+        width: 100%;
+        font-size: 14px;
+      }
+    }
+
+    .buttonBuy {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      text-wrap-mode: nowrap;
+      width: fit-content !important;
+      font-size: 30px;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 26px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 20px;
+        width: 160px;
+        margin-top: 0 !important;
+      }
+    }
+
+    .text {
+      direction: rtl;
+    }
+
+    .boxbg {
+      direction: rtl;
+      padding-right: 40px;
+      width: 330px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        direction: ltr;
+        padding-right: 10px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        padding-right: 10px;
+        direction: rtl;
+      }
+    }
+
+    .boxBanner02 {
+      direction: rtl;
+
+      @media (max-width: 1450px) {
+        width: 40%;
+        height: 130px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 92%;
+        height: 120px;
+      }
+
+      svg {
+        right: 30px !important;
+      }
+    }
+
+    .boxBanner01 {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      gap: 0;
+
+      p {
+        font-size: 30px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 20px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 16px;
+        }
+      }
+    }
+  }
+}
+
+.wrapeActionBtn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 18px;
+  padding-top: 18px;
+  padding-right: 22px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  z-index: 1000;
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    left: 25px;
+    right: auto;
+    padding-top: 0px;
+    bottom: 10px;
+    top: auto !important;
+    left: 25px;
+    justify-content: start;
+    gap: 10px;
+  }
+
+  img {
+    width: 69px;
+    height: 69px;
+    cursor: pointer;
+
+    @media (min-width: 0px) and (max-width: 768px) {
+      width: 50px;
+      height: 50px;
+    }
+  }
+
+  &.showBtn {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    height: fit-content;
+    top: 13%;
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      bottom: 5px;
+      top: unset;
+    }
+  }
+
+  .imageContainer {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+    padding-bottom: 6px;
+    /* reserve space for label so siblings won't move */
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      padding-bottom: 15px;
+      gap: 0;
+    }
+
+    img {
+      outline: none;
+      display: block;
+      user-select: none;
+      -webkit-user-drag: none;
+    }
+
+    /* keep the label in flow (no max-height/overflow) but hidden visually */
+    span {
+      display: block;
+      opacity: 0;
+      transform: translateY(6px);
+      transition: opacity 0.22s ease, transform 0.22s ease;
+      color: #000;
+      text-align: center;
+      font-family: "Roboto", sans-serif;
+      font-size: 14px;
+      font-weight: 400;
+      line-height: normal;
+      pointer-events: none;
+      /* prevents accidental hover on the label */
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        opacity: 1;
+      }
+    }
+
+    /* reveal on hover / keyboard focus - no layout shift */
+    &:hover span,
+    &:focus-within span {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
+.wraper_arrow_top {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  display: flex;
+  justify-content: end;
+  align-items: center;
+  gap: 18px;
+  padding-top: 18px;
+  padding-right: 22px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(20px);
+  transition: all 0.4s ease-in-out;
+  z-index: 1000;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  background-color: #222;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0px !important;
+  width: 60px !important;
+  height: 60px !important;
+  cursor: pointer;
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    width: 50px !important;
+    height: 50px !important;
+    background-color: #b3b3b3;
+  }
+
+  &.showBtnArrow {
+    opacity: 1;
+    visibility: visible;
+    transform: translateY(0);
+    height: fit-content;
+    bottom: 5%;
+  }
+
+  .arrowUpSvg {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='24' height='24' viewBox='0 0 24 24' fill='none'%3E%3Cg clip-path='url(%23clip0_3377_222)'%3E%3Cpath fill-rule='evenodd' clip-rule='evenodd' d='M13.6684 20.4315L13.6684 8.2315L19.5337 13.8315L21 12.4315L12.621 4.4315L4.24202 12.4315L5.70834 13.8315L11.5736 8.2315L11.5736 20.4315L13.6684 20.4315Z' fill='white'/%3E%3C/g%3E%3Cdefs%3E%3CclipPath id='clip0_3377_222'%3E%3Crect width='24' height='24' fill='white' transform='translate(24 1.04907e-06) rotate(90)'/%3E%3C/clipPath%3E%3C/defs%3E%3C/svg%3E");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    display: block;
+    width: 24px;
+    height: 24px;
+  }
+}
+
+:global(.urdu) .boxBottomBanner {
+  @media (max-width: 1450px) {
+    align-items: end;
+  }
+
+  .boxBanner01 {
+    @media (max-width: 1450px) {
+      margin-bottom: 20px;
+      gap: 0px !important;
+      padding-top: 12px;
+      padding-bottom: 12px;
+    }
+
+    h3 {
+      @media (max-width: 1200px) {
+        font-size: 40px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 768px) {
+        font-size: 24px !important;
+      }
+    }
+  }
+
+  .boxBanner02 {
+    @media (max-width: 1450px) {
+      margin-bottom: 20px;
+      height: fit-content;
+    }
+  }
+}
+
+.whiteText {
+  color: #fff !important;
+}
+
+.callUs {
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+
+       @media (min-width: 1301px) and (max-width: 1400px) {
+     font-size: 20px;
+  }
+  @media (min-width: 1201px) and (max-width: 1300px) {
+    font-size: 18px;
+  }
+
+  @media (min-width: 1024px) and (max-width: 1200px) {
+    font-size: 16px;
+  }
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    font-size: 16px;
+  }
+
+  @media (min-width: 768px) and (max-width: 991px) {
+    font-size: 18px;
+  }
+
+  a {
+    color: #000;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    text-decoration-line: underline;
+    text-decoration-style: solid;
+    text-decoration-skip-ink: auto;
+    text-decoration-thickness: auto;
+    text-underline-offset: auto;
+    text-underline-position: from-font;
+
+         @media (min-width: 1301px) and (max-width: 1400px) {
+     font-size: 20px;
+  }
+    @media (min-width: 1201px) and (max-width: 1300px) {
+      font-size: 18px;
+    }
+
+    @media (min-width: 1024px) and (max-width: 1200px) {
+      font-size: 16px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      font-size: 16px;
+    }
+
+    @media (min-width: 768px) and (max-width: 991px) {
+      font-size: 18px;
+    }
+  }
+}

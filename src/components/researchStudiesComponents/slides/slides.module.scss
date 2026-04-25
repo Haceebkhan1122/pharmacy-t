@@ -1,0 +1,136 @@
+.sliderBottom {
+  background: #f2f8ff;
+  padding: 24px 0;
+  cursor: pointer;
+
+  .bannerBottomSlider {
+    padding-left: 20px;
+
+    .slideBox {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      @media (min-width: 0px) and (max-width: 768px) {
+        width: fit-content;
+      }
+      img {
+        width: 32px;
+        height: 32px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          width: 20px;
+          height: 20px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 15px;
+          height: 15px;
+        }
+      }
+
+      p {
+        color: rgba(0, 0, 0, 0.7);
+        font-family: "Roboto", sans-serif;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        margin: 0;
+        text-wrap-mode: nowrap;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 16px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 12px;
+        }
+      }
+    }
+  }
+}
+
+.slideHeading{
+  color: rgba(0, 0, 0, 0.70);
+}
+
+.sliderWrapper {
+  background: #f2f8ff;
+  overflow: hidden;
+  white-space: nowrap;
+  width: 100%;
+  padding: 10px 0;
+  gap: 20px;
+}
+
+.sliderTrack {
+  display: inline-flex;
+  align-items: center;
+  gap: 20px;
+  animation: scroll 60s linear infinite;
+}
+
+.slideBox {
+  width: fit-content !important;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 14px;
+  white-space: nowrap;
+  margin: 0px 22px;
+  padding: 12px;
+
+  p {
+    color: rgba(0, 0, 0, 0.7);
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+    margin: 0;
+    text-wrap-mode: nowrap;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      font-size: 18px;
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      font-size: 16px;
+    }
+  }
+
+  img {
+    width: 24px;
+    height: 24px;
+  }
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.sliderWrapper:hover .sliderTrack {
+  animation-play-state: paused;
+}
+
+.slidesBoxWrapper {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 100px;
+}
+
+:global(.urdu) {
+
+  .slideBox{
+    direction: rtl;
+    p{
+      font-family: "Jameel Noori Nastaleeq";
+    }
+  }
+}

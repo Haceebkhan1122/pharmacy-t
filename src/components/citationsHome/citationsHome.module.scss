@@ -1,0 +1,105 @@
+/* citations.module.scss */
+
+.citationsection {
+  background: #E0E7EE;
+  display: flex;
+width: 100%;
+padding: 60px 0;
+flex-direction: column;
+align-items: center;
+}
+
+
+/* Heading (centered vertically in your design it's left-aligned; keep left) */
+.headingTop {
+ color: #000;
+font-family: "Roboto", sans-serif;
+font-size: 48px;
+font-style: normal;
+font-weight: 400;
+line-height: 55px;
+text-align: left;
+margin-bottom: 51px !important;
+}
+
+.citationInner {
+  font-family: "Roboto", sans-serif;
+  color: #222;
+font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: 32px; /* 133.333% */
+  word-break: break-word;
+}
+
+/* refine <p> inside parsed content */
+.citationInner p {
+  margin: 0 0 8px 0;
+  /* keep last paragraph tight */
+}
+
+/* tiny superscript reference style if you want [1][2] tiny */
+.citationInner sup {
+  font-size: 10px;
+  vertical-align: super;
+  margin-left: 4px;
+}
+
+/* link style inside citation */
+.citationInner a {
+  color: #0b76c6;
+  text-decoration: underline;
+}
+
+/* Responsive tweaks */
+@media (max-width: 992px) {
+  .headingTop {
+    font-size: 26px;
+    margin-bottom: 15px !important;
+  }
+  .citationInner {
+    font-size: 14px;
+    max-width: 100%;
+  }
+  .citationBox {
+    padding: 0;
+  }
+}
+
+@media (max-width: 576px) {
+  .citationsection {
+    padding: 24px 0;
+  }
+  .headingTop {
+    font-size: 20px;
+    margin-bottom: 15px !important;
+  }
+  .citationBox {
+    padding: 0;
+  }
+  .citationInner {
+    font-size: 13px;
+    line-height: 1.4;
+  }
+}
+
+
+:global(.urdu) {
+
+  .headingTop{
+    text-align: right;
+    font-family: "Jameel Noori Nastaleeq";
+    font-size: 48px;
+    direction: rtl;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 40px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+      }
+  }
+  .citationInner{
+    text-align: right;
+  }
+}

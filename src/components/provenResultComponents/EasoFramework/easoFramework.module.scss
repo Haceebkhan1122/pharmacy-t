@@ -1,0 +1,198 @@
+.wrapper {
+  background: #ebf3fb;
+  padding: 100px 0;
+  margin-block: 100px;
+
+  @media (max-width: 991px) {
+    padding: 70px 0;
+    margin-block: 70px;
+  }
+
+  @media (max-width: 767px) {
+    padding: 50px 0;
+    margin-block: 50px;
+  }
+}
+
+/* ---------------- HEADER ---------------- */
+
+.frameworkHeader {
+  text-align: center;
+  margin-bottom: 80px;
+
+  @media (max-width: 767px) {
+    margin-bottom: 40px;
+  }
+}
+
+.title {
+  color: #222;
+  font-family: "Roboto", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 65px;
+  margin: 0;
+
+  @media (max-width: 991px) {
+    font-size: 36px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 26px;
+    line-height: normal;
+  }
+}
+
+/* ---------------- CARDS ---------------- */
+
+.componentCard {
+  background: #ffffff;
+  padding: 40px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  gap: 24px;
+  height: 316px;
+
+  /* 🔑 spacing for tablet & mobile */
+  @media (max-width: 991px) {
+    height: auto;
+    margin-bottom: 30px;
+    padding: 30px 25px;
+  }
+
+  @media (max-width: 767px) {
+    padding: 25px 20px;
+    margin-bottom: 25px;
+  }
+}
+
+/* Desktop shapes */
+.card1 {
+  border-radius: 40px 40px 0 40px;
+}
+.card2 {
+  border-radius: 40px;
+}
+.card3 {
+  border-radius: 40px 40px 40px 0;
+}
+
+/* Mobile – simpler shape */
+@media (max-width: 767px) {
+  .card1,
+  .card2,
+  .card3 {
+    border-radius: 24px;
+  }
+}
+
+.cardTitle {
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  max-width: 50%;
+
+  @media (max-width: 991px) {
+    font-size: 26px;
+    max-width: 100%;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 20px;
+  }
+}
+
+.cardDescription {
+  color: #000;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin: 0;
+
+  @media (max-width: 991px) {
+    font-size: 20px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 16px;
+  }
+}
+
+/* ---------------- KEY TAKEAWAYS ---------------- */
+
+.keyTakeaways {
+  border-radius: 40px;
+  background: linear-gradient(
+    80deg,
+    #ec733d 1.83%,
+    #ee673a 41.33%,
+    #f15b38 98.17%
+  );
+  padding: 50px;
+  margin-top: 40px;
+
+  @media (max-width: 991px) {
+    padding: 40px;
+  }
+
+  @media (max-width: 767px) {
+    padding: 30px;
+    border-radius: 24px;
+  }
+}
+
+.takeawaysTitle {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 32px;
+  font-weight: 400;
+  margin: 0;
+
+  @media (max-width: 991px) {
+    font-size: 26px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 20px;
+    margin-bottom: 16px;
+  }
+}
+
+.takeawaysList {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  padding-top: 30px;
+}
+
+.takeawayItem {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-weight: 400;
+  margin-bottom: 14px;
+  padding-left: 25px;
+  position: relative;
+
+  &:last-child {
+    margin-bottom: 0;
+  }
+
+  &:before {
+    content: "•";
+    position: absolute;
+    left: 0;
+    font-size: 22px;
+    font-weight: 700;
+  }
+
+  @media (max-width: 991px) {
+    font-size: 20px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 16px;
+  }
+}

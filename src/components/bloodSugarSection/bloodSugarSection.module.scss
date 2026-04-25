@@ -1,0 +1,142 @@
+.bloodSmainBox {
+    h2 {
+        padding: 0 80px;
+        color: #000;
+        text-align: center;
+        font-family: "Roboto", sans-serif;
+
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400 !important;
+        line-height: 55px;
+
+        @media (min-width: 0) and (max-width: 767px) {
+            padding: 0;
+            font-size: 32px !important;
+            line-height: 45px !important;
+
+        }
+
+        /* 114.583% */
+        span {
+            font-weight: 500;
+        }
+
+    }
+
+    .box01 {
+        height: 176px;
+        flex-shrink: 0;
+        border-radius: 40px;
+        border: 2px solid #D4DEF1;
+        display: flex;
+        align-items: center;
+        gap: 30px;
+        padding: 43px;
+        margin: 50px 0;
+
+        @media (min-width: 0) and (max-width: 767px) {
+            padding: 12px;
+            height: 156px;
+            gap: 15px;
+            margin: 30px 0;
+        }
+
+        h3 {
+            width: 241px;
+
+            color: #70CC0D;
+            text-align: center;
+            font-family: "Roboto", sans-serif !important;
+            font-size: 100px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 65px;
+
+            @media (min-width: 0) and (max-width: 767px) {
+
+                width: 101px;
+                font-size: 35px !important;
+
+            }
+
+            /* 65% */
+        }
+
+        p {
+            color: #000;
+            font-family: "Roboto", sans-serif !important;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            width: 64%;
+
+            @media (min-width: 0) and (max-width: 767px) {
+
+                font-size: 17px !important;
+
+            }
+        }
+    }
+
+    .boxstyle {
+        width: 630px;
+        height: 274px;
+        flex-shrink: 0;
+        border-radius: 40px;
+        padding: 50px 40px;
+
+        @media (min-width: 0) and (max-width: 767px) {
+            width: 100%;
+            border-radius: 20px;
+            height: 174px;
+
+        }
+
+        h6 {
+            color: #000;
+            font-size: 60px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+
+            @media (min-width: 0) and (max-width: 767px) {
+
+                font-size: 35px !important;
+
+            }
+        }
+
+        p {
+            width: 464px;
+            color: #000;
+            font-size: 30px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+            margin-top: 12px !important;
+
+            @media (min-width: 0) and (max-width: 767px) {
+                font-size: 18px !important;
+                width: 100%;
+
+            }
+        }
+
+    }
+
+    .box001 {
+        background: #E7FFCE;
+
+        @media (min-width: 0) and (max-width: 767px) {
+            margin-bottom: 30px !important;
+
+
+        }
+    }
+
+    .box002 {
+        background: rgba(219, 227, 242, 0.30);
+    }
+}

@@ -1,0 +1,1436 @@
+.bmiCalculator {
+    background-color: #EBF3FB;
+    padding: 120px 0;
+
+    h1 {
+        font-family: "Inter", sans-serif;
+        font-weight: 400;
+        font-size: 50px;
+        line-height: 100%;
+        letter-spacing: 0px;
+        color: #222222;
+        vertical-align: middle;
+    }
+
+    p {
+        font-family: "Roboto", sans-serif;
+        font-weight: 400;
+        font-size: 20px;
+        margin: 24px 0 30px !important;
+        line-height: 32px;
+        letter-spacing: 0px;
+        color: #1C352D;
+    }
+
+    form {
+        .error {
+            color: red;
+            position: absolute;
+            top: 90px;
+            left: 0;
+            width: 100%;
+            font-size: 14px;
+        }
+
+        label {
+            font-family: "Roboto", sans-serif;
+            font-weight: 400;
+            font-size: 20px;
+            line-height: 100%;
+            margin-bottom: 9px;
+            letter-spacing: 0%;
+            vertical-align: middle;
+            color: #222;
+        }
+
+        input {
+            border: 1px solid rgba(151, 169, 189, 0.3);
+            border-radius: 8px;
+            font-family: "Roboto", sans-serif;
+            font-weight: 400;
+            font-style: Light;
+            padding: 18.4px 20px;
+            font-size: 18px;
+            color: rgba(28, 53, 45, 1);
+            line-height: 100%;
+            letter-spacing: 0%;
+            vertical-align: middle;
+
+            &::placeholder {
+                color: rgba(28, 53, 45, 1);
+            }
+        }
+
+        button {
+            font-family: "Roboto", sans-serif;
+            margin-top: 50px;
+            font-weight: 500;
+            font-size: 24px;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: white;
+            border: none;
+            padding: 13px 20px;
+            border-radius: 20px;
+            background: linear-gradient(180deg, rgba(225, 170, 77, 0.00) 0%, rgba(225, 170, 77, 0.40) 118.33%), linear-gradient(0deg, #F15938 0%, #F15938 100%), #F15938;
+            text-align: center;
+            vertical-align: middle;
+             cursor: pointer;
+  transition: all 0.3s ease;
+  border: 0.5px solid #f15938;
+  &:hover {
+    background: #fff !important;
+    color: #f15938 !important;
+    border: 0.5px solid #f15938;
+}
+
+
+        }
+    }
+
+    .bmiProgress {
+        background-color: rgba(255, 255, 255, 1);
+        padding: 20px 0 75px 0;
+        margin-left: 0;
+        // border-radius: 40px;
+        text-align: center;
+
+        .chartBmi {
+            width: 100%;
+            height: 360px;
+            min-height: 360px;
+
+            @media (min-width: 768px) and (max-width: 1100px) {
+                height: 370px;
+                min-height: 370px;
+            }
+
+            @media (min-width: 0px) and (max-width: 767px) {
+                height: 300px;
+                min-height: 300px;
+            }
+        }
+
+        .boxBMI {
+            width: 416px;
+            margin: 0 auto;
+
+            @media (max-width:1023px) and (min-width: 768px) {
+                width: 100%;
+            }
+
+            @media (max-width:767px) and (min-width: 320px) {
+                width: 100%;
+            }
+        }
+
+        .circleIndicator {
+            position: absolute;
+            left: 10%;
+            bottom: 37%;
+            width: 24px;
+            height: 24px;
+            background-color: white;
+            border-radius: 50%;
+            border: 7px solid #006d6f;
+            z-index: 2;
+        }
+
+        .bmiText {
+            position: absolute !important;
+            top: 61% !important;
+            left: 50% !important;
+            transform: translate(-50%, -50%) !important;
+            text-align: center !important;
+
+            // @media screen and (min-width: 1281px) and (max-width: 1535px) {
+            //     top: 57% !important;
+            //     left: 55% !important;
+            // }
+
+            // @media screen and (min-width: 1201px) and (max-width: 1280px) {
+            //     top: 60% !important;
+            //     left: 57% !important;
+            // }
+
+            // @media (min-width : 1024px) and (max-width : 1200px) {
+            //     top: 59% !important;
+            //     left: 54% !important;
+            // }
+
+            p {
+                margin: 0 !important;
+                color: rgba(28, 53, 45, 1);
+                font-family: "Roboto", sans-serif;
+                font-weight: 500;
+                font-size: 20px;
+                margin-bottom: 14px !important;
+                line-height: 100%;
+                letter-spacing: 0px;
+                text-align: center;
+                vertical-align: middle;
+            }
+
+            h2 {
+                margin: 0;
+                font-family: "Roboto", sans-serif;
+                font-weight: 400;
+                font-size: 48px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                text-align: center;
+                color: rgba(28, 53, 45, 1);
+                vertical-align: middle;
+                color: "#1d2b20"
+            }
+        }
+
+        .bmiValue {
+            text-align: center;
+            margin-top: 0px;
+            display: flex;
+            justify-content: space-between;
+            color: #1d2b20;
+            padding: 0;
+            width: 81%;
+            position: absolute;
+            bottom: 100px;
+            left: -5px;
+            right: 0;
+            margin: auto;
+
+            //     @media screen and (max-width: 1745px) and (min-width: 1537px) {
+            //         width: 88%;
+            //         left: 14%;
+            //     }
+
+            //     @media screen and (min-width: 1281px) and (max-width: 1535px) {
+            // bottom: 130px;
+            // width: 82% !important;
+            // left: 9% !important;
+            //     }
+
+            //     @media screen and (min-width: 1200px) and (max-width: 1280px) {
+            //                width: 84%;
+            // left: 5%;
+            // bottom: 130px;
+            //     }
+
+            //     @media (min-width : 1024px) and (max-width : 1200px) {
+            //         width: 84% !important;
+            //         bottom: 38% !important;
+            //         left: 9%;
+            //     }
+
+            //     @media (min-width : 768px) and (max-width : 1024px) {
+            //         width: auto;
+            //     }
+
+            span {
+                font-family: "Roboto", sans-serif;
+                font-weight: 500;
+                font-size: 18px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                text-align: center;
+                vertical-align: middle;
+                color: rgba(28, 53, 45, 1);
+            }
+        }
+
+        .bmiCheck {
+            background-color: rgba(235, 243, 251, 0.7);
+            border-radius: 16px;
+            margin-top: -48px !important;
+            padding: 24px;
+            width: 372px;
+            margin-left: auto;
+            position: relative;
+            left: -16px;
+
+            // @media (min-width: 1024px) and (max-width: 1200px) {
+            //     left: -25px;
+            //     width: 80% !important;
+            // }
+
+            h4 {
+                font-family: "Roboto", sans-serif;
+                font-weight: 500;
+                font-size: 20px;
+                line-height: 100%;
+                letter-spacing: 0%;
+                text-align: center;
+                margin: 0 !important;
+                margin-bottom: 14px !important;
+                vertical-align: middle;
+                color: #313131;
+            }
+
+            p {
+                font-family: "Roboto", sans-serif;
+                font-weight: 400;
+                margin: 0 !important;
+                font-size: 18px;
+                color: #313131;
+                line-height: normal;
+                letter-spacing: 0%;
+                text-align: center;
+                vertical-align: middle;
+            }
+        }
+    }
+
+    @media (max-width: 1024px) {
+        .bmiProgress {
+            padding: 20px 20px 50px 30px;
+
+            .bmiText {
+                top: 64% !important;
+                left: 48% !important;
+            }
+
+            .bmiValue {
+                left: -22px;
+                width: 83%;
+                bottom: 110px;
+
+                span {
+                    font-family: "Roboto", sans-serif;
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 100%;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                    color: rgba(28, 53, 45, 1);
+                }
+            }
+
+            .bmiCheck {
+                margin-top: -50px !important;
+                width: 82%;
+                margin: auto;
+                padding: 15px;
+                left: -5px;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 1023px) and (min-width: 768px) {
+        padding: 50px 0;
+
+        h1 {
+            font-size: 35px;
+        }
+
+        p {
+            font-size: 17px;
+            margin: 20px 0 !important;
+            line-height: 25px;
+        }
+
+        form {
+            .error {
+                color: red;
+                position: absolute;
+                top: 90px;
+                left: 0;
+                width: 100%;
+                font-size: 14px;
+            }
+
+            label {
+                font-family: "Roboto", sans-serif;
+                font-weight: 400;
+                font-size: 16px;
+                line-height: 100%;
+                margin-bottom: 9px;
+                letter-spacing: 0%;
+                vertical-align: middle;
+                color: #222;
+            }
+
+            input {
+                padding: 15px 20px;
+                font-size: 16px;
+            }
+
+            button {
+                font-size: 17px;
+                padding: 20px;
+                margin-top: 30px;
+            }
+        }
+
+        .bmiProgress {
+            padding: 10px 20px 50px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 49% !important;
+                left: 50% !important;
+            }
+
+            .bmiValue {
+                width: 82%;
+                bottom: 180px;
+                left: 10px;
+
+                span {
+                    font-family: "Roboto", sans-serif;
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 100%;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                    color: rgba(28, 53, 45, 1);
+                }
+            }
+
+            .bmiCheck {
+                margin-top: -120px !important;
+                width: 96%;
+                padding: 15px;
+                left: 0;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 16px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 767px) and (min-width: 320px) {
+        padding: 50px 0;
+
+        h1 {
+            font-size: 26px;
+            text-align: center;
+        }
+
+        p {
+            font-size: 16px;
+            text-align: center;
+            margin: 15px 0 25px !important;
+            line-height: normal;
+        }
+
+        form {
+            .error {
+                top: 73px;
+                font-size: 12px;
+            }
+
+            label {
+                font-size: 16px;
+            }
+
+            input {
+                padding: 12.1px 20px;
+                font-size: 16px;
+            }
+
+            button {
+                font-size: 16px;
+                padding: 20px 30px;
+                margin-top: 30px;
+                margin-bottom: 30px;
+            }
+        }
+
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 52% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 93%;
+                bottom: 120px;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -140px !important;
+                padding: 20px 15px;
+                width: 100%;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 431px) {
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 60% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 83%;
+                bottom: 100px;
+                left: 0;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -60px !important;
+                padding: 20px 15px;
+                width: 90%;
+                left: 0;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 420px) {
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 60% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 81%;
+                bottom: 110px;
+                left: 0;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -60px !important;
+                padding: 20px 15px;
+                width: 95%;
+                left: 0;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 380px) {
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 53% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 80%;
+                bottom: 125px;
+                left: 0;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -80px !important;
+                padding: 20px 15px;
+                width: 90%;
+                left: 0;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 360px) {
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 53% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 80%;
+                bottom: 130px;
+                left: 0;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -70px !important;
+                padding: 20px 15px;
+                width: 88%;
+                margin-left: auto;
+                left: 0;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+
+    @media (max-width: 320px) {
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 30px;
+            margin-left: 0;
+
+            .bmiText {
+                top: 53% !important;
+                left: 50% !important;
+
+                p {
+                    font-size: 18px;
+                    margin-bottom: 10px !important;
+                }
+
+                h2 {
+                    font-size: 40px;
+                }
+            }
+
+            .bmiValue {
+                width: 100%;
+                bottom: 120px;
+                left: 0;
+
+                span {
+                    font-size: 16px;
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -70px !important;
+                padding: 20px 15px;
+                width: 100%;
+                left: 0;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-size: 18px;
+                }
+
+                p {
+                    font-size: 14px;
+                }
+            }
+        }
+    }
+}
+
+:global(.urdu) {
+    .bmiCalculator {
+        background-color: #EBF3FB;
+        padding: 120px 0;
+
+        h1 {
+            font-family: 'Jameel Noori Nastaleeq';
+            font-weight: 400;
+            font-size: 60px;
+            direction: rtl;
+            line-height: 100%;
+            letter-spacing: 0px;
+            color: rgba(28, 53, 45, 1);
+            vertical-align: middle;
+
+            span {
+                font-family: 'inter';
+            }
+        }
+
+        p {
+            font-family: 'Jameel Noori Nastaleeq';
+            font-weight: 400;
+            font-size: 30px;
+            direction: rtl;
+            margin: 24px 0 30px !important;
+            line-height: 32px;
+            letter-spacing: 0px;
+            color: #1C352D;
+
+            span {
+                font-family: 'inter';
+            }
+        }
+
+        form {
+            .error {
+                color: red;
+                position: absolute;
+                top: 90px;
+                left: 0;
+                width: 100%;
+                font-size: 14px;
+            }
+
+            label {
+                font-family: 'Jameel Noori Nastaleeq';
+                direction: rtl;
+                font-weight: 400;
+                width: 100%;
+                font-size: 24px;
+                line-height: 100%;
+                margin-bottom: 9px;
+                letter-spacing: 0%;
+                vertical-align: middle;
+                color: #222;
+            }
+
+            .buttonSubmit {
+                text-align: right;
+                direction: rtl;
+                font-family: 'Jameel Noori Nastaleeq';
+            }
+
+            input {
+                border: 1px solid rgba(151, 169, 189, 0.3);
+                border-radius: 8px;
+                font-family: "Roboto", sans-serif;
+                font-weight: 400;
+                font-style: Light;
+                padding: 18.4px 20px;
+                font-size: 18px;
+                color: rgba(28, 53, 45, 1);
+                line-height: 100%;
+                letter-spacing: 0%;
+                vertical-align: middle;
+
+                &::placeholder {
+                    color: rgba(28, 53, 45, 1);
+                }
+            }
+
+            button {
+                font-family: 'Jameel Noori Nastaleeq';
+                margin-top: 50px;
+                font-weight: 500;
+                font-size: 24px;
+                line-height: 100%;
+                letter-spacing: 0px;
+                color: white;
+                border: none;
+                padding: 13px 20px;
+                border-radius: 20px;
+                background: #222;
+                text-align: center;
+                vertical-align: middle;
+            }
+        }
+
+        .bmiProgress {
+            background-color: rgba(255, 255, 255, 1);
+            padding: 20px 0 75px 0;
+            margin-left: 0;
+            border-radius: 40px;
+            text-align: center;
+
+            .boxBMI {}
+
+            .circleIndicator {
+                position: absolute;
+                left: 10%;
+                bottom: 37%;
+                width: 24px;
+                height: 24px;
+                background-color: white;
+                border-radius: 50%;
+                border: 7px solid #006d6f;
+                z-index: 2;
+            }
+
+            .bmiText {
+                position: absolute !important;
+                top: 61% !important;
+                left: 50% !important;
+                transform: translate(-50%, -50%) !important;
+                text-align: center !important;
+
+                p {
+                    margin: 0 !important;
+                    color: rgba(28, 53, 45, 1);
+                    font-family: 'Jameel Noori Nastaleeq';
+                    font-weight: 500;
+                    font-size: 20px;
+                    margin-bottom: 14px !important;
+                    line-height: 100%;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                }
+
+                h2 {
+                    margin: 0;
+                    font-family: 'Jameel Noori Nastaleeq';
+                    font-weight: 400;
+                    font-size: 48px;
+                    line-height: 100%;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    color: rgba(28, 53, 45, 1);
+                    vertical-align: middle;
+                    color: "#1d2b20"
+                }
+            }
+
+            .bmiValue {
+                text-align: center;
+                margin-top: 0px;
+                display: flex;
+                justify-content: space-between;
+                color: #1d2b20;
+                padding: 0;
+                width: 350px;
+                position: absolute;
+                bottom: 110px;
+                left: 0;
+                right: 0;
+                margin: auto;
+
+                span {
+                    font-family: 'Jameel Noori Nastaleeq';
+                    font-weight: 500;
+                    font-size: 18px;
+                    line-height: 100%;
+                    letter-spacing: 0px;
+                    text-align: center;
+                    vertical-align: middle;
+                    color: rgba(28, 53, 45, 1);
+                }
+            }
+
+            .bmiCheck {
+                background-color: rgba(235, 243, 251, 0.7);
+                border-radius: 16px;
+                margin-top: -48px !important;
+                padding: 24px;
+                width: 372px;
+                margin-left: auto;
+                margin-right: auto;
+
+                h4 {
+                    font-family: "jameel noori nastaleeq";
+                    font-weight: 500;
+                    font-size: 32px;
+                    line-height: 100%;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    margin: 0 !important;
+                    margin-bottom: 14px !important;
+                    vertical-align: middle;
+                    color: #313131;
+                }
+
+                p {
+                    font-family: "jameel noori nastaleeq";
+                    font-weight: 400;
+                    margin: 0 !important;
+                    font-size: 24px;
+                    color: #313131;
+                    line-height: normal;
+                    letter-spacing: 0%;
+                    text-align: center;
+                    vertical-align: middle;
+                }
+            }
+        }
+
+        @media (max-width: 1024px) {
+            .bmiProgress {
+                padding: 20px 20px 50px;
+
+                .bmiText {
+                    top: 59% !important;
+                    left: 50% !important;
+                }
+
+                .bmiValue {
+                    width: 84%;
+                    bottom: 120px;
+
+                    span {
+                        font-family: 'Jameel Noori Nastaleeq';
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        vertical-align: middle;
+                        color: rgba(28, 53, 45, 1);
+                    }
+                }
+
+                .bmiCheck {
+                    margin-top: -50px !important;
+                    width: 100%;
+                    padding: 15px;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 1023px) and (min-width: 768px) {
+            padding: 50px 0;
+
+            h1 {
+                font-size: 35px;
+            }
+
+            p {
+                font-size: 19px;
+                margin: 20px 0 !important;
+                line-height: 25px;
+            }
+
+            form {
+                .error {
+                    color: red;
+                    position: absolute;
+                    top: 90px;
+                    left: 0;
+                    width: 100%;
+                    font-size: 14px;
+                }
+
+                label {
+                    font-family: 'Jameel Noori Nastaleeq';
+                    font-weight: 400;
+                    font-size: 16px;
+                    line-height: 100%;
+                    margin-bottom: 9px;
+                    letter-spacing: 0%;
+                    vertical-align: middle;
+                    color: #222;
+                }
+
+                input {
+                    padding: 15px 20px;
+                    font-size: 16px;
+                }
+
+                button {
+                    font-size: 17px;
+                    padding: 20px;
+                    margin-top: 30px;
+                }
+            }
+
+            .bmiProgress {
+                padding: 10px 20px 50px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 49% !important;
+                    left: 50% !important;
+                }
+
+                .bmiValue {
+                    width: 90%;
+                    bottom: 160px;
+                    left: 0;
+
+                    span {
+                        font-family: 'Jameel Noori Nastaleeq';
+                        font-weight: 500;
+                        font-size: 18px;
+                        line-height: 100%;
+                        letter-spacing: 0px;
+                        text-align: center;
+                        vertical-align: middle;
+                        color: rgba(28, 53, 45, 1);
+                    }
+                }
+
+                .bmiCheck {
+                    margin-top: -120px !important;
+                    width: 90%;
+                    padding: 15px;
+                    left: 0;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 16px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 767px) and (min-width: 320px) {
+            padding: 50px 0;
+
+            h1 {
+                font-size: 35px;
+                text-align: center;
+            }
+
+            p {
+                font-size: 17px;
+                text-align: center;
+                margin: 15px 0 25px !important;
+                line-height: normal;
+            }
+
+            form {
+
+                .error {
+                    top: 73px;
+                    font-size: 12px;
+                }
+
+                label {
+                    font-size: 16px;
+                }
+
+                input {
+                    padding: 12.1px 20px;
+                    font-size: 16px;
+                }
+
+                button {
+                    font-size: 16px;
+                    padding: 20px 30px;
+                    margin-top: 30px;
+                    margin-bottom: 30px;
+                }
+            }
+
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 58% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 93%;
+                    bottom: 140px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -100px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 431px) {
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 60% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 90%;
+                    bottom: 90px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -60px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 420px) {
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 60% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 90%;
+                    bottom: 90px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -50px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 380px) {
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 53% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 93%;
+                    bottom: 110px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -90px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 360px) {
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 50% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 93%;
+                    bottom: 115px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -100px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+
+        @media (max-width: 320px) {
+            .bmiProgress {
+                background-color: rgba(255, 255, 255, 1);
+                padding: 30px;
+                margin-left: 0;
+
+                .bmiText {
+                    top: 52% !important;
+                    left: 50% !important;
+
+                    p {
+                        font-size: 18px;
+                        margin-bottom: 10px !important;
+                    }
+
+                    h2 {
+                        font-size: 40px;
+                    }
+                }
+
+                .bmiValue {
+                    width: 100%;
+                    bottom: 120px;
+
+                    span {
+                        font-size: 16px;
+                    }
+                }
+
+                .bmiCheck {
+                    background-color: rgba(235, 243, 251, 0.7);
+                    border-radius: 16px;
+                    margin-top: -100px !important;
+                    padding: 20px 15px;
+                    width: 100%;
+                    margin-left: auto;
+                    margin-right: auto;
+
+                    h4 {
+                        font-size: 18px;
+                    }
+
+                    p {
+                        font-size: 14px;
+                    }
+                }
+            }
+        }
+    }
+}

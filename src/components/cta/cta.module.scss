@@ -1,0 +1,386 @@
+/* ---------- CTA BAR ---------- */
+.ctaRow {
+  margin-top: 30px;
+}
+
+.ctaCard {
+  background: #ef5a3a;
+  position: relative;
+  padding: 34px 0px 0px 0px;
+  height: 380px !important;
+}
+
+.ctaContent {
+  max-width: 58%;
+  z-index: 3;
+}
+
+.ctaTitle {
+  color: #FFF;
+  font-family: "Roboto", sans-serif;
+  font-size: 48px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+  width: 582px;
+  margin-bottom: 40px !important;
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 30px !important;
+    width: 382px;
+    text-align: center;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 30px !important;
+    width: auto;
+
+
+  }
+}
+
+/* button look */
+.ctaButton {
+  background: #fff;
+  color: #222;
+  border: 0;
+  font-size: 14px;
+  border-radius: 0;
+  cursor: pointer;
+  font-weight: 600;
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.12);
+  display: flex;
+  height: 60px;
+  padding: 14px 27px;
+  align-items: center;
+  gap: 10px;
+  color: #1A1A1A;
+  text-align: center;
+  font-family: "Roboto", sans-serif;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+  width: 341px;
+  transition: 0.5s;
+  text-wrap-mode: nowrap;
+
+  &:hover {
+    background-color: #E0E7EE;
+    color: #000;
+  }
+
+  @media(min-width:768px) and (max-width:1100px) {
+    font-size: 16px !important;
+    width: 270px;
+    height: 50px;
+  }
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 16px !important;
+    width: 100%;
+    height: 50px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+
+  }
+}
+
+/* arrow inside button */
+.ctaArrow {
+  display: inline-block;
+  transform: translateY(-1px);
+}
+
+/* right image region contains round background svg + doctor */
+.ctaImageWrap {
+  position: absolute;
+  right: 0px;
+  bottom: 0;
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+  z-index: 2;
+  width: 100%;
+  pointer-events: none;
+}
+
+/* round background svg sits behind doctor */
+.roundBg {
+  position: absolute;
+  right: 14%;
+  top: 8%;
+  width: 62%;
+  opacity: 0.18;
+}
+
+.roundSvg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* doctor image */
+.doctorWrap {
+  position: relative;
+  right: 0px;
+}
+
+.doctorImage {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+/* ---------- RESPONSIVE ---------- */
+@media (max-width: 992px) {
+  .statInner {
+    max-width: 100%;
+    height: 320px;
+  }
+
+  .bottomImageInner {
+    width: 140px;
+    height: 186px;
+
+  }
+
+  .bottomImageInnerRight {
+    width: 140px;
+    height: 186px;
+  }
+
+  .ctaContent {
+    max-width: 60%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .ctaCard {
+    padding: 26px;
+    min-height: 150px;
+
+    .h-100 {
+      @media (min-width: 0) and (max-width: 767px) {
+        height: auto !important;
+
+      }
+    }
+  }
+
+  .doctorWrap {
+    width: 220px;
+    right: 18px;
+    transform: translateY(6px);
+  }
+}
+
+@media (max-width: 768px) {
+  .statsRow {
+    flex-direction: column;
+    gap: 18px;
+  }
+
+  .statNote {
+    width: 60%;
+  }
+
+  .statCard {
+    padding: 22px;
+    min-height: 220px;
+    height: auto;
+    margin-top: 20px;
+  }
+
+  .bottomImageWrap {
+    right: 0px;
+    bottom: -10px;
+  }
+
+  .bottomImageRight {
+    height: 186px;
+    width: 100%;
+  }
+
+  .ctaCard {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 20px 20px 0px 20px;
+    // min-height: 200px;
+    height: auto !important;
+
+    .h-100 {
+      @media (min-width: 0) and (max-width: 767px) {
+        height: auto !important;
+
+      }
+    }
+  }
+
+  .ctaContent {
+    max-width: 100%;
+    margin-bottom: 16px;
+  }
+
+  .ctaImageWrap {
+    position: relative;
+    width: 100%;
+    justify-content: flex-end;
+    height: 151px;
+  }
+
+  .doctorWrap {
+    width: 100%;
+    right: 0;
+    transform: translateY(0);
+  }
+
+  .doctorImage {
+    width: 100%;
+    height: auto;
+    display: block;
+  }
+
+  .roundBg {
+    right: 6%;
+    top: -8%;
+    width: 50%;
+    opacity: 0.12;
+  }
+}
+
+@media (max-width: 420px) {
+  .statValue {
+    font-size: 36px;
+  }
+
+  .ctaTitle {
+    font-size: 20px;
+  }
+}
+
+@media (max-width: 359px) {
+  .bottomImageInner {
+    width: 120px;
+    height: 159.5px;
+  }
+
+  .bottomImageInnerRight {
+    width: 130px;
+    height: 180px;
+  }
+}
+
+:global(.urdu) {
+  .statCard {
+    direction: rtl;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      padding: 10px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      padding: 10px;
+    }
+
+    .statValue {
+      font-family: "Jameel Noori Nastaleeq" !important;
+
+    }
+
+    .statLead {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 30px !important;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 20px !important;
+        width: 90%;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 20px !important;
+        width: 90%;
+      }
+    }
+
+    .statLeadSmall {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+    }
+
+    .statNote {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      padding-left: 25px;
+      font-size: 20px;
+      font-weight: 400;
+
+      @media(min-width:768px) and (max-width:992px) {
+        padding-left: 10px;
+        font-size: 15px;
+      }
+
+      @media(min-width:0px) and (max-width:767px) {
+        padding-left: 0px;
+      }
+
+    }
+  }
+
+  .doctorWrap {
+    transform: scaleX(-1);
+  }
+
+  .bottomImageWrap {
+    left: 0;
+    right: unset;
+  }
+
+  .secondImage {
+    transform: scaleX(-1);
+  }
+
+  .ctaCard {
+    direction: rtl;
+    padding-bottom: 0;
+
+    .ctaTitle {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 50px;
+    }
+
+    .ctaButton {
+      font-family: 'Jameel Noori Nastaleeq' !important;
+      font-size: 30px;
+      font-weight: 400;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 22px !important;
+        width: 250px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {}
+    }
+
+  }
+}
+
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+
+  .doctorImage {
+    height: 180px;
+  }
+}
+
+@media (min-width: 992px) and (max-width: 1199px) {
+  .ctaTitle {
+    text-align: start;
+    font-size: 38px !important;
+  }
+}

@@ -1,0 +1,590 @@
+.patientSection {
+  padding-top: 100px;
+  background-color: #fff;
+
+  .displayCard {
+    border-radius: 30px;
+    margin: 5px;
+    height: 698px;
+    margin-bottom: 30px;
+    overflow: hidden;
+
+    .infoCol {
+      .header {
+        margin-bottom: 60px;
+        padding: 40px 0 0 40px;
+        h4 {
+          color: #000;
+          font-family: "Roboto", sans-serif;
+          font-size: 32px;
+          font-style: normal;
+          font-weight: 400;
+          line-height: 32px;
+
+          .name {
+            color: #f15938;
+            font-family: "Roboto", sans-serif;
+            font-size: 32px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: 32px;
+          }
+        }
+      }
+
+      .patientImg {
+        width: 100%;
+        background: #fff;
+      }
+    }
+
+    .statsCol {
+      opacity: 0.9;
+      background:
+        linear-gradient(
+          0deg,
+          rgba(241, 89, 56, 0.15) 0%,
+          rgba(241, 89, 56, 0.15) 100%
+        ),
+        #fff;
+      padding: 40px 32px;
+      display: flex;
+      align-items: flex-start;
+      flex-direction: column;
+
+      .statsList {
+        width: 100%;
+
+        .clinicalHeading {
+          color: #000;
+          font-family: "Roboto", sans-serif;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+          padding-bottom: 24px;
+        }
+
+        .item {
+          margin-bottom: 40px;
+
+          .label {
+            color: #000;
+            font-family: "Roboto", sans-serif;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 500;
+            line-height: normal;
+            margin-right: 10px;
+          }
+
+          .value {
+            color: #000;
+            font-family: "Roboto", sans-serif;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: normal;
+          }
+        }
+      }
+    }
+
+    .expCol {
+      padding: 40px;
+      display: flex;
+      flex-direction: column;
+      gap: 40px;
+
+      .orangeBox {
+        border-radius: 24px;
+        background: #f15938;
+        padding: 30px 24px;
+        border-radius: 14px;
+        p {
+          color: #fff;
+          font-family: "Roboto", sans-serif;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: 32px;
+
+          span {
+            color: #fff;
+            font-family: "Roboto", sans-serif;
+            font-size: 24px;
+            font-style: normal;
+            font-weight: 400;
+            line-height: 32px;
+          }
+        }
+      }
+
+      .blueBox {
+        border-radius: 24px;
+        opacity: 0.9;
+        background:
+          linear-gradient(
+            0deg,
+            rgba(241, 89, 56, 0.15) 0%,
+            rgba(241, 89, 56, 0.15) 100%
+          ),
+          #fff;
+        padding: 30px 24px;
+        h6 {
+          color: #000;
+          font-family: "Roboto", sans-serif;
+          font-size: 24px;
+          font-style: normal;
+          font-weight: 500;
+          line-height: normal;
+          padding-bottom: 30px;
+        }
+
+        p {
+          margin-bottom: 12px;
+        }
+
+        ul {
+          padding-left: 0px;
+          list-style: none;
+          li {
+            margin-bottom: 30px;
+            .diagnosisItem {
+              display: flex;
+              align-items: start;
+              gap: 12px;
+
+              .diagnosisText {
+                color: #000;
+                font-family: "Roboto", sans-serif;
+                font-size: 20px;
+                font-style: normal;
+                font-weight: 400;
+                line-height: 28px;
+                width: calc(100% - 44px);
+              }
+
+              .checkmarkIcon {
+                display: inline-block;
+                width: 32px;
+                height: 32px;
+                background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" fill="none"><path d="M12.7338 23.5385L5.62109 16.4258L7.04643 15.0001L12.7338 20.6875L24.9544 8.4668L26.3798 9.89246L12.7338 23.5385Z" fill="%23F15938"/></svg>');
+                background-size: cover;
+                background-repeat: no-repeat;
+                background-position: center;
+              }
+            }
+          }
+        }
+      }
+    }
+
+    .clinicalImg {
+      width: 100%;
+      background: #fff;
+      padding-bottom: 2px;
+    }
+  }
+
+  .toggleWrapper {
+    display: flex;
+    justify-content: center;
+    margin-bottom: 50px;
+    margin-top: 2rem;
+
+    .pill {
+      border-radius: 20px;
+      border: 0.5px solid #000;
+      padding: 10px;
+      display: flex;
+
+      button {
+        border: none;
+        background: transparent;
+        color: #000;
+        font-family: "Roboto", sans-serif;
+        font-size: 20px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        transition: 0.3s;
+        cursor: pointer;
+        border-radius: 14px;
+        height: 40px;
+        padding: 0 20px;
+
+        &.active {
+          background: #f15938;
+          color: #fff;
+          font-weight: 500;
+        }
+      }
+    }
+  }
+
+  .thumb {
+    cursor: pointer;
+    text-align: center;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 27px;
+
+    .thumbImg {
+      overflow: hidden;
+      aspect-ratio: 1;
+      height: 228px;
+      flex-shrink: 0;
+      border-radius: 30px;
+      background: #ebf3fb;
+      width: 100%;
+
+      img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top center;
+      }
+    }
+
+    p {
+      color: #222;
+      text-align: center;
+      font-family: "Roboto", sans-serif;
+      font-size: 24px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: normal;
+    }
+
+    &.activeThumb .thumbImg {
+      border-radius: 30px;
+      border: 3px solid #f15938;
+      background:
+        linear-gradient(0deg, rgba(0, 0, 0, 0.4) 0%, rgba(0, 0, 0, 0.4) 100%),
+        #ebf3fb;
+    }
+  }
+
+  .controlsRow {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+
+    .prevArrow,
+    .nextArrow {
+      background: none;
+      border: none;
+      font-size: 24px;
+      color: #2a3440;
+      cursor: pointer;
+      transition: color 0.2s ease;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+
+    .customPagination {
+      display: flex;
+      gap: 10px;
+      width: auto !important;
+      align-items: center;
+
+      /* Target Swiper internal bullets */
+      :global(.swiper-pagination-bullet) {
+        width: 33px;
+        height: 4px;
+        border-radius: 40px;
+        background: rgba(135, 153, 172, 0.5);
+        margin: 0 !important;
+        transition: all 0.3s ease;
+      }
+
+      :global(.swiper-pagination-bullet-active) {
+        background: #f15938;
+      }
+    }
+  }
+}
+
+/* -------------------- RESPONSIVE STYLES -------------------- */
+
+/* Mobile (up to 767px) */
+@media (max-width: 767px) {
+  .patientSection {
+    padding-top: 50px;
+
+    .displayCard {
+      flex-direction: column;
+      height: auto; /* let height adjust based on content */
+
+      .infoCol,
+      .statsCol,
+      .expCol {
+        width: 100%;
+      }
+
+      .infoCol {
+        .header {
+          padding: 20px;
+          margin-bottom: 0px;
+          h4 {
+            font-size: 24px;
+            line-height: 28px;
+
+            .name {
+              font-size: 24px;
+              line-height: 28px;
+            }
+          }
+        }
+
+        .patientImg {
+          height: auto;
+          max-height: 250px;
+          object-fit: contain;
+        }
+      }
+
+      .statsCol {
+        padding: 20px;
+
+        .statsList {
+          .item {
+            margin-bottom: 15px;
+
+            .label,
+            .value {
+              font-size: 16px;
+            }
+          }
+
+          .clinicalHeading {
+            font-size: 18px;
+            padding-bottom: 16px;
+          }
+        }
+      }
+
+      .expCol {
+        padding: 20px;
+        gap: 20px;
+
+        .orangeBox {
+          padding: 20px;
+          p {
+            font-size: 16px;
+
+            span {
+              font-size: 16px;
+            }
+          }
+        }
+
+        .blueBox {
+          padding: 20px;
+
+          h6 {
+            font-size: 18px;
+            padding-bottom: 15px;
+          }
+
+          ul li {
+            margin-bottom: 15px !important;
+          }
+
+          .diagnosisItem {
+            gap: 8px;
+
+            .diagnosisText {
+              font-size: 16px !important;
+            }
+
+            .checkmarkIcon {
+              width: 24px !important;
+              height: 24px !important;
+            }
+          }
+        }
+      }
+
+      .clinicalImg {
+        padding: 0 20px 20px 20px;
+      }
+    }
+
+    .toggleWrapper {
+      margin-bottom: 20px;
+
+      .pill button {
+        font-size: 16px;
+        height: 36px;
+        padding: 0 16px;
+      }
+    }
+
+    .thumb {
+      gap: 16px;
+
+      .thumbImg {
+        height: 300px;
+      }
+
+      p {
+        font-size: 16px;
+      }
+
+      &.activeThumb .thumbImg {
+        border-width: 2px;
+      }
+    }
+
+    .controlsRow {
+      gap: 20px;
+      margin-top: 30px;
+
+      .prevArrow,
+      .nextArrow {
+        font-size: 20px;
+      }
+
+      .customPagination :global(.swiper-pagination-bullet) {
+        width: 20px;
+        height: 3px;
+      }
+    }
+  }
+}
+
+/* Tablet (768px - 1023px) */
+@media (min-width: 768px) and (max-width: 1199px) {
+  .patientSection {
+    .displayCard {
+      flex-direction: row; /* keep 2 columns per row */
+      flex-wrap: wrap; /* allow wrapping to next line */
+      height: auto;
+
+      .infoCol,
+      .statsCol,
+      .expCol {
+        // width: 48%; /* 2 columns per row with small gap */
+        padding: 15px;
+        margin-bottom: 20px; /* space between rows */
+      }
+
+      .infoCol {
+        .header {
+          margin-bottom: 0px;
+          padding: 20px;
+        }
+
+        .header h4 {
+          font-size: 22px;
+          line-height: 26px;
+
+          .name {
+            font-size: 22px;
+            line-height: 26px;
+          }
+        }
+
+        .patientImg {
+          max-height: 330px;
+          object-fit: cover;
+          object-position: top center;
+        }
+      }
+
+      .statsCol {
+        .statsList {
+          .item {
+            margin-bottom: 15px;
+
+            .label,
+            .value {
+              font-size: 16px;
+            }
+          }
+
+          .clinicalHeading {
+            font-size: 18px;
+            padding-bottom: 16px;
+          }
+        }
+      }
+
+      .expCol {
+        gap: 15px;
+
+        .orangeBox {
+          padding: 15px;
+          p {
+            font-size: 16px;
+
+            span {
+              font-size: 16px;
+            }
+          }
+        }
+
+        .blueBox {
+          padding: 15px;
+
+          h6 {
+            font-size: 18px;
+            padding-bottom: 15px;
+          }
+
+          ul li {
+            margin-bottom: 15px !important;
+          }
+
+          .diagnosisItem {
+            gap: 6px;
+
+            .diagnosisText {
+              font-size: 14px !important;
+            }
+
+            .checkmarkIcon {
+              width: 24px !important;
+              height: 24px !important;
+            }
+          }
+        }
+      }
+
+      .clinicalImg {
+        padding: 0 10px 15px 10px;
+      }
+    }
+
+    .toggleWrapper .pill button {
+      font-size: 16px;
+      height: 36px;
+      padding: 0 16px;
+    }
+
+    .thumb .thumbImg {
+      height: 220px;
+    }
+
+    .controlsRow {
+      gap: 20px;
+
+      .prevArrow,
+      .nextArrow {
+        font-size: 20px;
+      }
+
+      .customPagination :global(.swiper-pagination-bullet) {
+        width: 22px;
+        height: 3px;
+      }
+    }
+  }
+}

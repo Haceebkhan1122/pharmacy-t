@@ -1,0 +1,316 @@
+
+.wrapper {
+  background: #fff;
+  padding: 100px 0;
+}
+
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  justify-content: center;
+  margin-bottom: 50px;
+
+  .title {
+    color: #000;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 48px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+  }
+
+  .subtitle {
+    color: #222;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: 32px;
+    margin-top: 20px !important;
+    width: 60%;
+  }
+}
+
+.cardsGrid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 40px;
+}
+
+.card {
+  background:
+    linear-gradient(0deg, #ebf3fb 0%, #ebf3fb 100%), rgba(245, 219, 213, 0.6);
+  padding: 40px;
+  height: 330px;
+}
+
+.card1 { border-radius: 40px 40px 0 40px; }
+.card2 { border-radius: 40px; }
+.card3 { border-radius: 40px 40px 40px 0; }
+
+.cardContent {
+  display: flex;
+  flex-direction: column;
+
+  .iconWrapper {
+    width: 100px;
+    height: 100px;
+    margin-bottom: 42px;
+
+    img {
+      width: 100%;
+      height: 100%;
+    }
+  }
+}
+
+.cardTitle {
+  font-family: "Roboto", sans-serif;
+  color: #000;
+  font-size: 34px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+@media (min-width: 1024px) and (max-width: 1365px) {
+  .wrapper {
+    padding: 80px 0;
+  }
+
+  .header {
+    margin-bottom: 40px;
+
+    .title {
+      font-size: 40px;
+    }
+
+    .subtitle {
+      width: 70%;
+      font-size: 20px;
+      line-height: 28px;
+    }
+  }
+
+  .cardsGrid {
+    gap: 30px;
+    grid-template-columns: repeat(3, 1fr); /* still 3 columns */
+  }
+
+  .card {
+    padding: 32px;
+    height: 300px;
+  }
+
+  .cardContent {
+    .iconWrapper {
+      width: 88px;
+      height: 88px;
+      margin-bottom: 32px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 28px;
+  }
+}
+
+/* Tablet — 768px to 1023px
+   (switch to 2 columns, reduce paddings/fonts so everything shows without overflow) */
+@media (min-width: 768px) and (max-width: 1023px) {
+  .wrapper {
+    padding: 70px 0;
+  }
+
+  .header {
+    margin-bottom: 36px;
+
+    .title {
+      font-size: 36px;
+    }
+
+    .subtitle {
+      width: 80%;
+      font-size: 18px;
+      line-height: 26px;
+      margin-top: 14px !important;
+    }
+  }
+
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr); /* 2 columns on tablet */
+    gap: 24px;
+  }
+
+  .card {
+    padding: 28px;
+    height: 280px; /* slightly taller to allow stacked content */
+  }
+
+  .cardContent {
+    .iconWrapper {
+      width: 84px;
+      height: 84px;
+      margin-bottom: 28px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 20px;
+    min-height: 48px;
+  }
+}
+
+/* Mobile / small screens — up to 767px
+   (single column, stacked, smaller paddings, show all content) */
+@media (max-width: 767px) {
+  .wrapper {
+    padding: 50px 0;
+  }
+
+  .header {
+    margin-bottom: 30px;
+
+    .title {
+      font-size: 26px;
+    }
+
+    .subtitle {
+      width: 90%;
+      font-size: 16px;
+      line-height: 20px;
+      margin-top: 12px !important;
+    }
+  }
+
+  .cardsGrid {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+
+  .card {
+    padding: 20px;
+    height: auto;
+    min-height: 200px;
+  }
+
+  .cardContent {
+    .iconWrapper {
+      width: 72px;
+      height: 72px;
+      margin-bottom: 20px;
+    }
+  }
+
+  .cardTitle {
+    font-size: 16px;
+    min-height: auto;
+
+    br {
+    display: none;
+  }
+  }
+}
+
+
+
+
+/* Laptops (1024px to 1366px) */
+@media (max-width: 1366px) {
+  .wrapper {
+    padding: 80px 0;
+  }
+
+  .header .title {
+    font-size: 40px;
+  }
+
+  .header .subtitle {
+    width: 75%;
+    font-size: 20px;
+  }
+
+  .card {
+    padding: 30px;
+    height: 300px;
+  }
+
+  .cardTitle {
+    font-size: 28px;
+  }
+}
+
+/* Tablets (768px to 1023px) */
+@media (max-width: 1023px) {
+  .header .subtitle {
+    width: 90%;
+  }
+
+  .cardsGrid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .card {
+    height: auto;
+    min-height: 280px;
+  }
+
+  /* Reset special radius on tablet for better grid look */
+  .card1,
+  .card2,
+  .card3 {
+    border-radius: 30px;
+  }
+}
+
+/* Mobile (Up to 767px) */
+@media (max-width: 767px) {
+  .wrapper {
+    padding: 50px 0;
+  }
+
+  .header {
+    margin-bottom: 30px;
+
+    .title {
+      font-size: 28px;
+    }
+
+    .subtitle {
+      width: 100%;
+      font-size: 16px;
+      line-height: 24px;
+    }
+  }
+
+  .cardsGrid {
+    grid-template-columns: 1fr;
+  }
+
+  .card {
+    padding: 25px;
+    min-height: auto;
+    border-radius: 20px !important;
+  }
+
+  .cardContent .iconWrapper {
+    width: 70px;
+    height: 70px;
+    margin-bottom: 20px;
+  }
+
+  .cardTitle {
+    font-size: 22px;
+
+    br {
+      display: none;
+    }
+
+    // Mobile par forced line break hata di
+  }
+}

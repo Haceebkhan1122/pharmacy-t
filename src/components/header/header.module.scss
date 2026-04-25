@@ -1,0 +1,545 @@
+.topBar {
+  display: flex;
+  align-items: center;
+  position: fixed; 
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 99; 
+  background: rgba(255, 255, 255, 0.60);
+  backdrop-filter: blur(10px);
+
+  :global(.navbar-toggler) {
+    box-shadow: none;
+
+    &:focus {
+      outline: none;
+      box-shadow: none;
+    }
+  }
+
+  @media (min-width: 768px) and (max-width: 1100px) {
+    height: auto;
+  }
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    height: auto;
+  }
+
+  @media (min-width: 768px) and (max-width: 992px) {
+    padding: 0px 0;
+  }
+
+  .mobileSpacing {
+    background: rgba(255, 255, 255, 0.4);
+
+    @media (min-width: 768px) and (max-width : 1250px) {
+      padding: 0px 0;
+    }
+  }
+
+  .language {
+    width: 120px;
+    height: 32px;
+    flex-shrink: 0;
+    border-radius: 10px;
+    border: 1px solid #fff;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    background: #000;
+    align-items: center;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      margin-left: auto;
+      margin-right: 0px;
+      height: 38px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      margin-left: auto;
+      margin-right: 0px;
+      height: 38px;
+    }
+
+    a {
+      text-decoration: none;
+      text-align: center;
+      color: #fff;
+      font-family: Inter, sans-serif;
+      padding: 0 !important;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      position: relative;
+      display: flex;
+      gap: 5px;
+      align-items: center;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 14px;
+        color: #000;
+        text-align: left;
+        padding: 10px !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 14px;
+        color: #000;
+        text-align: left;
+        padding: 10px !important;
+      }
+    }
+  }
+
+  .medicationContainer {
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      background-color: rgba(255, 255, 255, 0.4);
+    }
+  }
+
+  .topheaderLink {
+    display: flex;
+    justify-content: end;
+    gap: 60px;
+    width: 65%;
+    height: 42px;
+    flex-shrink: 0;
+    border-radius: 0 0 0 40px;
+    background: #000;
+    align-items: center;
+    padding: 0px 50px 0 50px;
+    margin-right: -25px;
+    margin-left: auto;
+
+    @media (min-width: 768px) and (max-width: 992px) {
+      display: none;
+      justify-content: space-between;
+      width: 570px;
+      height: 40px;
+      margin-right: 0px;
+    }
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      gap: 24px;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      width: 100%;
+      margin-right: 0;
+      width: 100%;
+      justify-content: center !important;
+      align-items: baseline;
+      height: 34px;
+      gap: 20px !important;
+      padding: 0px 20px 0 5px;
+    }
+
+    a {
+      text-decoration: none;
+      text-align: center;
+      color: #fff;
+      font-family: "Roboto", sans-serif;
+      padding: 0 !important;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      position: relative;
+      text-wrap-mode: nowrap;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 14px;
+        margin-top: 0px;
+        // margin-left: 12px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 10px;
+        position: relative;
+        inset: 10px;
+      }
+
+      &::after {
+          content: '';
+          height: 100%;
+          position: absolute;
+          width: 2px;
+          background: #fff !important;
+          right: -10px;
+
+          @media(min-width:768px) and (max-width:1100px) {
+              right: -23px;
+          }
+
+          @media(min-width:0px) and (max-width:767px) {
+              right: -12px !important;
+          }
+      }
+
+      &:last-child {
+        &::after {
+          display: none;
+        }
+      }
+
+      &:nth-child(3) {
+        &::after {
+          display: none;
+        }
+      }
+
+      /* 116.456% */
+    }
+  }
+
+  .logoContainer{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 160px;
+    margin-left: 20px;
+
+    .logoImage{
+      width: 100%;
+      height: 100%;
+      object-fit: contain;
+    }
+
+@media (min-width: 0px) and (max-width: 768px) {
+
+  width: auto;
+  margin-left: 0px;
+  margin-top: 5px;
+
+  .logoImage {
+    height: 35px;
+    width: 95px;
+  }
+}
+
+  }
+
+  .bottomheaderLink {
+    height: 65px;
+    display: flex;
+    gap: 15px;
+    align-items: center;
+    justify-content: center;
+    padding-right: 15px;
+
+
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      white-space: nowrap;
+    }
+
+    @media (min-width: 768px) and (max-width: 991px) {
+      flex-direction: column;
+      align-items: start;
+      justify-content: start;
+    }
+
+    @media (min-width: 0px) and (max-width: 767px) {
+      display: block;
+      height: auto;
+    }
+
+    a {
+      color: #000 !important;
+      font-family: "Roboto", sans-serif;
+
+      font-size: 18px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      text-decoration: none;
+
+      transition: transform 160ms cubic-bezier(0.2, 0.9, 0.2, 1),
+        box-shadow 200ms ease,
+        background-color 200ms ease,
+        color 200ms ease;
+      /* keep links from wrapping/expanding unexpectedly */
+      white-space: nowrap;
+
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 14px;
+      }
+
+      @media (min-width: 768px) and (max-width: 991px) {
+        display: block;
+        text-align: left;
+        padding: 15px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        display: block;
+        text-align: left;
+        padding: 15px;
+      }
+
+
+      &:hover,
+      &:focus {
+        /* visual hover only — no padding or font-size changes */
+        background: linear-gradient(180deg,
+            rgba(225, 170, 77, 0) 0%,
+            rgba(225, 170, 77, 0.4) 118.33%),
+          linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee730a;
+        color: #fff !important;
+        border-color: rgba(239, 90, 58, 0.15);
+        box-shadow: 0 8px 22px rgba(239, 90, 58, 0.12);
+        /* use transform/scale for visual emphasis instead of changing layout */
+        transform: translateY(-3px) scale(1.02);
+        outline: none;
+        text-align: center;
+        border-radius: 40px;
+      }
+
+      &.active {
+      background: linear-gradient(
+          180deg,
+          rgba(225, 170, 77, 0) 0%,
+          rgba(225, 170, 77, 0.4) 118.33%
+        ),
+        linear-gradient(0deg, #f15938 0%, #f15938 100%), #ee730a;
+      color: #fff !important;
+      border-radius: 40px;
+      box-shadow: 0 8px 22px rgba(239, 90, 58, 0.12);
+      transform: translateY(-3px) scale(1.02);
+    }
+    }
+
+    .contactbtn {
+      border-radius: 10px;
+      border: 1px solid #000;
+      width: 136px;
+      height: 32px;
+      flex-shrink: 0;
+      color: #000;
+      font-family: "Roboto", sans-serif;
+
+      font-size: 14px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      display: inline-block;
+      text-align: center;
+      // line-height: 36px;
+      text-decoration: none;
+      transition: 0.6s ease;
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        margin-top: 15px;
+        width: 136px;
+
+        height: 32px;
+        font-size: 16px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        display: block;
+        text-align: center;
+        text-decoration: none;
+        transition: 0.6s ease;
+        padding: 0;
+        line-height: 32px;
+        margin-left: 14px !important;
+      }
+
+      &:hover {
+        background-color: #70cc0d;
+        border-color: #70cc0d;
+        color: #fff;
+      }
+    }
+  }
+
+  .dropdownTopBar {
+    a {
+      color: #000 !important;
+      text-align: left;
+      padding: 5px 10px !important;
+    }
+  }
+
+  h2 {
+    width: 100%;
+    height: 100%;
+    color: #000;
+    text-align: center;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 600;
+    line-height: normal;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    padding-left: 22px;
+
+    @media (min-width: 0px) and (max-width: 768px) {
+      font-size: 20px;
+    }
+  }
+}
+
+.barRight {
+  color: #fff;
+
+  @media (min-width: 0px) and (max-width : 767px) {
+    position: relative;
+    top: 5px;
+
+  }
+}
+
+.afterBox {
+  a {
+    &::after {
+      display: none;
+    }
+  }
+}
+
+.dropdownCustom {
+  a {
+    &::after {
+      display: none;
+    }
+  }
+
+  .weight {
+    font-size: 16px !important;
+  }
+}
+
+.dropdownCustom {
+  a {
+    &::after {
+      display: none;
+    }
+  }
+
+  .weight {
+    font-size: 16px !important;
+  }
+}
+
+:global(.urdu) {
+  .bottomheaderLink {
+    direction: rtl;
+    padding-right: 0px;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      white-space: break-spaces;
+    }
+
+
+    a {
+      font-family: "Jameel Noori Nastaleeq" !important;
+      font-size: 22px;
+
+      @media (min-width: 768px) and (max-width: 1100px) {
+        white-space: pre !important;
+      }
+    }
+  }
+
+  .navLinkHeader {
+    direction: rtl;
+  }
+
+  .topheaderLink {
+    margin-right: -5%;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      margin-right: 0;
+    }
+
+    @media (min-width: 0px) and (max-width: 768px) {
+      margin-right: 0;
+    }
+
+  }
+
+  .bottomheaderLink {
+    @media (min-width: 768px) and (max-width: 1100px) {
+      position: relative;
+      right: 9%;
+    }
+  }
+
+  .topheaderLink {
+    // direction: rtl;
+    position: relative;
+    width: 60%;
+
+    //  @media (min-width: 768px) and (max-width: 1100px) {
+    //   margin-right: 36px;
+    // }
+
+
+    a {
+      // font-family: "Jameel Noori Nastaleeq" !important;
+
+      &::after {
+        right: 145px !important;
+      }
+
+      &:nth-child(1) {
+        order: 3;
+      }
+
+      &:nth-child(2) {
+        order: 2;
+      }
+
+      &:nth-child(3) {
+        order: 1;
+      }
+    }
+
+    .dropdownTopBar {
+      order: 4;
+    }
+  }
+}
+
+@media (min-width: 768px) and (max-width: 1100px) {
+
+  .logoImage {
+    height: 60px;
+    width: 100px;
+  }
+}
+
+.lineBar{
+  color: #fff !important;
+}
+
+
+    .uanNumber {
+      color: #fff !important;
+      text-align: center;
+      font-family: "Roboto", sans-serif;
+      font-size: 16px;
+      font-style: normal;
+      font-weight: 400;
+      line-height: normal;
+      letter-spacing: -0.8px;
+      position: relative;
+
+      @media (min-width: 0) and (max-width: 767px) {
+        font-size: 10px;
+        inset: 10px;
+      }
+    }

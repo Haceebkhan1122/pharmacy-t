@@ -1,0 +1,116 @@
+.sliderWrapper {
+  background: #f2f8ff;
+  overflow: hidden;
+  width: 100%;
+}
+
+.sliderTrack {
+  display: flex;
+  width: max-content; // 🔥 important
+  animation: scroll 25s linear infinite;
+}
+
+ .slideBox {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      @media (min-width: 0px) and (max-width: 768px) {
+        width: fit-content;
+      }
+      img {
+        width: 32px;
+        height: 32px;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          width: 20px;
+          height: 20px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          width: 15px;
+          height: 15px;
+        }
+      }
+
+      p {
+        color: rgba(0, 0, 0, 0.7);
+        font-family: "Roboto", sans-serif;
+        font-size: 22px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+        margin: 0;
+        text-wrap-mode: nowrap;
+
+        @media (min-width: 768px) and (max-width: 1100px) {
+          font-size: 16px;
+        }
+
+        @media (min-width: 0px) and (max-width: 767px) {
+          font-size: 12px;
+        }
+      }
+    }
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    transform: translateX(-50%);
+  }
+}
+
+.sliderWrapper:hover .sliderTrack {
+  animation-play-state: paused;
+}
+
+
+
+
+
+
+
+
+.sliderWrapper {
+  background: #f2f8ff;
+  overflow: hidden;
+  width: 100%;
+}
+
+.sliderTrack {
+  display: flex;
+  width: max-content;
+  /* Animation ko smooth rakhne ke liye linear infinite zaroori hai */
+  animation: scroll 25s linear infinite;
+}
+
+.slideBox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 10px 40px;
+  /* Space thoda badha diya hai clear look ke liye */
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.slideHeading{
+  color: rgba(0, 0, 0, 0.70);
+}
+
+@keyframes scroll {
+  0% {
+    transform: translateX(0);
+  }
+
+  100% {
+    /* -50% is the magic number because we doubled the data */
+    transform: translateX(-50%);
+  }
+}
+
+.sliderWrapper:hover .sliderTrack {
+  animation-play-state: paused;
+}

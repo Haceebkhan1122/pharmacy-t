@@ -1,0 +1,265 @@
+/* =========================
+   Base (Desktop ≥1200px)
+========================= */
+
+.wrapper {
+  background: #fff;
+}
+
+.left {
+  background: #f159381a;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.image {
+  max-width: 100%;
+  // height: 100%;
+}
+
+.right {
+  background:
+    linear-gradient(
+      180deg,
+      rgba(225, 170, 77, 0) 0%,
+      rgba(225, 170, 77, 0.4) 118.33%
+    ),
+    #f15938;
+
+  padding-inline-start: 50px;
+  padding-top: 50px;
+}
+
+.title {
+  color: #fff;
+  font-family: "Roboto", sans-serif;
+  font-size: 48px;
+  font-weight: 500;
+  line-height: 55px;
+}
+
+.list {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+  padding-top: 50px;
+}
+
+.card {
+  border-radius: 30px;
+  background: #fff;
+  padding: 25px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  width: 90%;
+
+  p {
+    margin: 0;
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+  }
+}
+
+.number {
+  width: 50px;
+  height: 50px;
+  flex-shrink: 0;
+
+  img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+  }
+}
+
+.mildFoods {
+  margin-top: 40px;
+  margin-bottom: 65px;
+
+  h4 {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-size: 24px;
+    font-weight: 500;
+    padding-bottom: 10px;
+  }
+
+  p {
+    color: #fff;
+    font-family: "Roboto", sans-serif;
+    font-size: 22px;
+    font-weight: 400;
+    width: 90%;
+  }
+}
+
+/* =========================
+   Small Laptop (992px–1199px)
+========================= */
+
+@media (min-width: 992px) and (max-width: 1199px) {
+
+  .right {
+    padding-inline-start: 40px;
+    padding-top: 40px;
+  }
+
+  .title {
+    font-size: 36px;
+    line-height: 44px;
+  }
+
+  .list {
+    padding-top: 30px;
+    gap: 20px;
+  }
+
+  .card {
+    width: 95%;
+    padding: 24px;
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .number {
+    width: 40px;
+    height: 40px;
+  }
+
+  .mildFoods {
+    margin-top: 30px;
+    margin-bottom: 50px;
+
+    h4 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+}
+
+/* =========================
+   Tablet (768px–991px)
+========================= */
+
+@media (min-width: 768px) and (max-width: 991px) {
+
+  .left {
+    padding-top: 40px;
+    height: 500px;
+
+    img{
+      object-fit: contain;
+      height: 100%;
+    }
+  }
+
+  .right {
+    padding: 40px 30px;
+  }
+
+  .title {
+    font-size: 36px;
+    line-height: 36px;
+  }
+
+  .list {
+    padding-top: 30px;
+    align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    padding: 20px;
+
+    p {
+      font-size: 18px;
+      text-align: left;
+    }
+  }
+
+  .number {
+    width: 38px;
+    height: 38px;
+  }
+
+  .mildFoods {
+    margin-top: 25px;
+    margin-bottom: 40px;
+
+    h4 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+}
+
+/* =========================
+   Mobile (≤767px)
+========================= */
+
+@media (max-width: 767px) {
+
+  .left {
+    padding-top: 30px;
+  }
+
+  .right {
+    padding: 30px 20px;
+    // text-align: center;
+  }
+
+  .title {
+    font-size: 26px;
+    line-height: 32px;
+  }
+
+  .list {
+    padding-top: 25px;
+    gap: 16px;
+    // align-items: center;
+  }
+
+  .card {
+    width: 100%;
+    padding: 15px;
+    gap: 10px;
+    border-radius: 20px;
+
+    p {
+      font-size: 14px;
+      line-height: 20px;
+      // text-align: left;
+    }
+  }
+
+  .number {
+    width: 30px;
+    height: 30px;
+  }
+
+  .mildFoods {
+    margin-top: 20px;
+    margin-bottom: 20px;
+
+    h4 {
+      font-size: 20px;
+    }
+
+    p {
+      font-size: 16px;
+      line-height: 20px;
+    }
+  }
+}

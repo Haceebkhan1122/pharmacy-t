@@ -1,0 +1,190 @@
+.outerFrame {
+  padding-block: 60px;
+
+  @media (max-width: 767px) {
+        padding-block: 30px;
+      }
+
+  /* LEFT area */
+  .left {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    .leftInner {
+      position: relative;
+      width: 100%;
+      max-width: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      @media (max-width: 767px) {
+        flex-direction: column;
+      }
+    }
+
+    .imageMask {
+      width: 100%;
+      height: 570px;
+      overflow: hidden;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+
+      img {
+        width: 100%;
+        height: 100%;
+      }
+
+      @media (max-width: 1100px) and (min-width: 768px) {
+        height: 450px;
+      }
+
+      @media (max-width: 767px) {
+        height: auto;
+        margin-bottom: 20px;
+
+        img {
+          height: auto;
+        }
+      }
+    }
+  }
+
+  .cardContainer {
+
+    .card {
+      width: 100%;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      padding: 0px 20px;
+
+      @media (max-width: 1100px) and (min-width: 768px) {
+        display: block;
+        padding: 0px 15px;
+      }
+
+      @media (max-width: 767px) {
+        display: block;
+        padding: 0;
+      }
+
+      .cardTitle {
+        color: #000;
+        font-family: "Roboto", sans-serif;
+        font-size: 48px;
+        font-style: normal;
+        font-weight: 400;
+        line-height: normal;
+
+        @media (max-width: 1100px) and (min-width: 768px) {
+          font-size: 30px !important;
+        }
+
+        @media (max-width: 767px) {
+          font-size: 25px !important;
+        }
+      }
+
+      .cardDescription {
+        margin-block: 30px !important;
+        color: #222;
+        font-family: "Roboto", sans-serif;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 32px;
+
+        @media (max-width: 1100px) and (min-width: 768px) {
+          margin-top: 10px !important;
+          font-size: 18px;
+          line-height: 26px;
+        }
+
+        @media (max-width: 767px) {
+          margin-top: 10px !important;
+          font-size: 16px;
+          line-height: 22px;
+        }
+
+        ul {
+          padding-top: 20px;
+        }
+      }
+
+      .bulletList {
+        color: #222;
+        font-family: "Roboto", sans-serif;
+        font-size: 24px;
+        font-weight: 400;
+        line-height: 32px;
+
+        @media (max-width: 1100px) and (min-width: 768px) {
+          font-size: 18px;
+          line-height: 26px;
+        }
+
+        @media (max-width: 767px) {
+          font-size: 16px;
+          line-height: 22px;
+        }
+      }
+    }
+  }
+}
+
+/* URDU Support */
+:global(.urdu) {
+  .outerFrame {
+    .left {
+      .imageMask {
+        @media (max-width: 767px) {
+          margin-right: 15px;
+          margin-top: 20px;
+        }
+      }
+    }
+  }
+
+  .cardContainer {
+    .card {
+      align-items: flex-end;
+
+      .cardTitle {
+        direction: rtl;
+        font-family: "Jameel Noori Nastaleeq" !important;
+        line-height: 65px;
+        font-size: 60px;
+
+        @media (max-width: 1100px) and (min-width: 768px) {
+          font-size: 40px;
+        }
+
+        @media (max-width: 767px) {
+          font-size: 30px !important;
+          line-height: 40px;
+        }
+      }
+
+      .cardDescription {
+        direction: rtl;
+        font-family: "Jameel Noori Nastaleeq" !important;
+        font-size: 30px;
+        line-height: 34px;
+        font-weight: 400;
+
+        @media (max-width: 1100px) and (min-width: 768px) {
+          font-size: 18px;
+          line-height: 26px;
+        }
+
+        @media (max-width: 767px) {
+          font-size: 18px;
+          line-height: 24px;
+        }
+      }
+    }
+  }
+}

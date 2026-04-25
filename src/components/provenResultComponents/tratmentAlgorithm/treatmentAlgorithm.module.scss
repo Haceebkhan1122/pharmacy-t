@@ -1,0 +1,112 @@
+.wrapper {
+  background: #ffffff;
+}
+
+/* ---------------- HEADER ---------------- */
+
+.header {
+  text-align: center;
+  margin-bottom: 60px;
+
+  @media (max-width: 767px) {
+    margin-bottom: 40px;
+  }
+}
+
+.title {
+  color: #222;
+  font-family: "Roboto", sans-serif;
+  font-size: 48px;
+  font-weight: 400;
+  line-height: 65px;
+  margin: 0;
+
+  @media (max-width: 991px) {
+    font-size: 36px;
+    line-height: 42px;
+  }
+
+  @media (max-width: 767px) {
+    font-size: 26px;
+    line-height: 36px;
+  }
+
+}
+
+/* ---------------- SCROLL CONTAINER ---------------- */
+
+.scrollContainer {
+  overflow-x: auto;
+  overflow-y: hidden;
+  border-radius: 30px;
+  border: 1px solid rgba(7, 51, 79, 0.6);
+  padding-bottom: 16px;
+  scroll-behavior: smooth;
+
+  /* mobile touch scrolling */
+  -webkit-overflow-scrolling: touch;
+
+  @media (max-width: 767px) {
+    border-radius: 20px;
+  }
+
+  /* ===== Webkit Scrollbar ===== */
+  &::-webkit-scrollbar {
+    height: 10px;
+
+    @media (max-width: 767px) {
+      height: 6px;
+    }
+  }
+
+  &::-webkit-scrollbar-track {
+    background: #ebf3fb;
+    border-radius: 100px;
+    margin: 0 24px;
+
+    @media (max-width: 767px) {
+      margin: 0 12px;
+    }
+  }
+
+  &::-webkit-scrollbar-thumb {
+    background: rgba(7, 51, 79, 0.3);
+    border-radius: 100px;
+    box-shadow: 0 2px 6px rgba(7, 51, 79, 0.25);
+  }
+
+  &::-webkit-scrollbar-thumb:hover {
+    background: rgba(7, 51, 79, 0.4);
+  }
+
+  /* ===== Firefox ===== */
+  scrollbar-width: thin;
+}
+
+/* ---------------- IMAGE WRAPPER ---------------- */
+
+.imageWrapper {
+  display: inline-flex;
+  align-items: center;
+  width: max-content; /* 🔑 ensures horizontal scroll */
+}
+
+/* ---------------- IMAGE ---------------- */
+
+.algorithmImage {
+  display: block;
+  height: auto;
+  width: auto;
+  max-width: none;
+  padding: 50px;
+
+  @media (max-width: 991px) {
+    padding: 40px;
+    height: 500px;
+  }
+
+  @media (max-width: 767px) {
+    padding: 24px;
+    height: 400px;
+  }
+}

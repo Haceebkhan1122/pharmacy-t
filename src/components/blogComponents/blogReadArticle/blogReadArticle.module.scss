@@ -1,0 +1,119 @@
+.blogReadArticle {
+  padding-top: 100px;
+
+  .spacing {
+    padding-top: 100px;
+
+    @media (min-width: 768px) and (max-width: 1200px) {
+      padding-top: 40px;
+    }
+
+    @media (min-width: 0) and (max-width: 767px) {
+      padding-top: 0px;
+      display: none;
+    }
+  }
+  .articleList {
+    img {
+      width: 100%;
+      height: 208px;
+    }
+
+    h6 {
+      color: #1c352d99;
+      font-weight: 500;
+      font-family: "Barlow", sans-serif;
+      font-size: 16px;
+    }
+
+    h4 {
+      font-size: 24px;
+      color: #1c352d;
+      padding: 16px 0 0px;
+      margin-bottom: 18px !important;
+      font-family: "Barlow", sans-serif;
+      font-weight: 400;
+      overflow: hidden;
+      text-overflow: ellipsis;
+      display: -webkit-box;
+      width: 290px;
+      height: 75px;
+      -webkit-box-orient: vertical;
+    }
+
+    span {
+      cursor: pointer;
+    }
+
+    a {
+      text-decoration: underline;
+      color: #000;
+      font-size: 22px;
+      font-weight: 500;
+      text-underline-offset: 3px;
+      font-family: "Barlow", sans-serif;
+    }
+  }
+
+  @media (max-width: 1024px) and (min-width: 768px) {
+    padding-top: 70px;
+    padding-bottom: 0;
+
+    .articleList {
+      img {
+        width: 100%;
+        height: 130px;
+      }
+
+      h6 {
+        font-size: 14px;
+      }
+
+      h4 {
+        font-size: 18px;
+        padding: 16px 0;
+        height: 56px;
+        width: auto;
+      }
+
+      span {
+        cursor: pointer;
+      }
+
+      a {
+        font-size: 16px;
+      }
+    }
+  }
+
+  @media (max-width: 767px) and (min-width: 0px) {
+    padding: 50px 0;
+
+    .articleList {
+      img {
+        height: auto;
+      }
+
+      h6 {
+        margin-top: 16px !important;
+        font-size: 14px !important;
+      }
+
+      h4 {
+        padding-bottom: 5px !important;
+        font-size: 18px;
+        height: auto;
+        width: auto;
+        margin-bottom: 10px !important;
+      }
+
+      span {
+        cursor: pointer;
+      }
+
+      a {
+        font-size: 16px;
+      }
+    }
+  }
+}

@@ -1,0 +1,330 @@
+.allWrape {
+  width: 100%;
+  position: relative;
+  margin-top: 100px;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      margin-block: 50px;
+      }
+
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    margin-top: 50px;
+  }
+
+  .topWrapeee {
+    width: 100%;
+    display: flex;
+    // align-items: center;
+    justify-content: space-between;
+    padding: 0px 0px 50px 0px;
+
+    @media (min-width: 0px) and (max-width: 768px) {
+      width: 100%;
+      padding: 0px;
+      justify-content: center;
+    }
+
+    h2 {
+      color: #000;
+      font-family: "Figtree-Medium";
+      font-size: 48px;
+      font-style: normal;
+      font-weight: 500;
+      line-height: 55px;
+      text-align: left;
+      width: 50%;
+
+      @media (min-width: 0px) and (max-width: 768px) {
+        margin-left: 0px !important;
+        font-size: 22px !important;
+        line-height: 34px !important;
+        width: 90%;
+        text-align: center;
+        margin-bottom: 40px !important;
+      }
+    }
+  }
+}
+
+.sliderWrapper {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  overflow: hidden;
+  width: 100%;
+  // padding-left: 40px;
+
+  @media (min-width: 0) and (max-width: 767px) {
+    padding-left: 0px;
+    margin-bottom: 20px;
+  }
+}
+
+.sliderContainer {
+  width: 100%;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  transition: all 0.5s ease;
+  position: relative;
+  justify-content: center;
+  padding-bottom: 125px;
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    padding-bottom: 30px !important;
+    gap: 8px;
+    justify-content: start;
+    padding: 5px;
+  }
+}
+
+.slide {
+  flex-shrink: 0;
+  height: 500px !important;
+  background: #fff;
+  box-shadow: 0 20px 40px 0 rgba(203, 214, 209, 0.6);
+  overflow: hidden;
+  transition: all 0.3s ease-in-out;
+  position: relative;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+        height: 400px !important;
+      }
+
+
+  @media (min-width: 0px) and (max-width: 767px) {
+    width: 90px;
+    border-radius: 20px;
+    transform: none;
+    margin-left: 2px;
+    height: 300px !important;
+  }
+}
+
+.sideSlide {
+  width: 330px;
+  height: 380px;
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    width: 50%;
+    height: 270px;
+  }
+}
+
+.centerSlide {
+  width: 600px;
+  height: 380px;
+  box-shadow: 0 25px 50px rgba(0, 0, 0, 0.1);
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    width: 50%;
+    height: 270px;
+  }
+}
+
+.textSlide {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  padding: 40px;
+  align-items: center;
+  height: 100%;
+
+    @media (min-width: 768px) and (max-width: 1100px) {
+      padding: 25px;
+      }
+
+
+  @media (min-width: 0) and (max-width: 767px) {
+    padding: 15px;
+  }
+
+  p {
+    color: #222;
+    font-family: "Roboto", sans-serif;
+    font-size: 20px;
+    font-style: normal;
+    font-weight: 400;
+    line-height: normal;
+
+    @media (min-width: 0) and (max-width: 767px) {
+      font-size: 14px;
+    }
+  }
+
+  span {
+    color: #222;
+    font-family: "Figtree-Regular";
+    font-size: 16px;
+    font-style: normal;
+    font-weight: 400;
+    text-align: left !important;
+    width: 100%;
+    line-height: 36px;
+
+    @media (min-width: 0) and (max-width: 767px) {
+      font-size: 12px;
+    }
+  }
+}
+
+.textSlide h2 {
+  width: 100%;
+  font-size: 24px;
+  font-weight: 700;
+  text-align: left !important;
+  color: #222;
+  font-size: 32px;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 36px;
+  display: flex;
+  flex-direction: column;
+  color: #f15938 !important;
+  font-family: "figtree-medium" !important;
+  font-size: 24px;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+
+  @media (min-width: 0) and (max-width: 767px) {
+    font-size: 16px;
+    line-height: normal;
+  }
+}
+
+.image {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.arrows {
+  display: flex;
+  gap: 16px;
+
+  @media (min-width: 0px) and (max-width: 768px) {
+    width: 100%;
+    // padding-right: 24px !important;
+    justify-content: center;
+  }
+
+  img {
+    @media (min-width: 0px) and (max-width: 768px) {
+      width: 45px;
+      height: 45px;
+    }
+  }
+}
+
+.arrowBtn {
+  background: #f0f0f0;
+  border: none;
+  padding: 12px;
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background 0.3s;
+  font-size: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  &:hover {
+    background: #d9d9d9;
+  }
+}
+
+:global(.urdu) {
+  .sliderWrapper {
+    direction: rtl;
+      @media (min-width: 0px) and (max-width: 767px) {
+        padding-right: 0;
+      }
+  }
+
+  .image{
+        transform: scaleX(-1);
+  }
+
+  .sliderContainer{
+
+      @media (min-width: 0px) and (max-width: 767px) {
+
+        padding-inline: 10px !important;
+      }
+  }
+  .centerSlide{
+      @media (min-width: 0px) and (max-width: 767px) {
+        width: 48%;
+      }
+  }
+
+  .topWrapeee h2 {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    width: auto;
+    text-align: right;
+    font-size: 50px !important;
+    line-height: 60px !important;
+
+     @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 40px !important;
+        line-height: normal !important;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 30px !important;
+
+      }
+  }
+
+  .textSlide p {
+    font-family: "Jameel Noori Nastaleeq" !important;
+   font-size: 24px;
+font-style: normal;
+font-weight: 400;
+line-height: normal;
+
+     @media (min-width: 768px) and (max-width: 1100px) {
+        font-size: 20px;
+      }
+
+      @media (min-width: 0px) and (max-width: 767px) {
+        font-size: 16px;
+      }
+  }
+
+  .textSlide h1 {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    text-align: right !important;
+    color: #f15938;
+    font-size: 24px !important;
+  }
+
+  .textSlide span {
+    font-family: "Jameel Noori Nastaleeq" !important;
+    text-align: right !important;
+    font-size: 24px !important;
+    font-weight: 400;
+  }
+  .arrows {
+    direction: ltr;
+  }
+  .sliderWrapper {
+    padding-left: 0;
+  }
+}
+
+.textSlide {
+  font-family: "Roboto", sans-serif !important;
+  padding: 20px;
+
+  h2 {
+    color: #f15938;
+    font-family: "Roboto", sans-serif !important;
+    font-size: 22px !important;
+    font-style: normal;
+    font-weight: 500 !important;
+    line-height: normal;
+  }
+}
